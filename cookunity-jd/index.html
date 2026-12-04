@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikhil Khedkar — CookUnity Application</title>
+<style>
+:root{--paper:#fffaf0;--cream:#f9edce;--ink:#302923;--soft:#665950;--gold:#e9b642;--gold2:#f2d480;--red:#a53e2e;--border:#d6cbb7;--white:#fffefb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.53}
+a{color:inherit}
+.shell{max-width:1110px;margin:0 auto;padding:0 28px}
+.sitebar{background:var(--white);border-bottom:1px solid var(--border)}
+.sitebar-in{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+.wordmark{font-size:17px;font-weight:850;letter-spacing:-.04em}
+.wordmark small{display:block;font-size:10.5px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+nav{display:flex;gap:20px;font-size:13px;font-weight:650}
+nav a{text-decoration:none}
+.pill{background:#f7df9b;border-radius:99px;padding:5px 12px;font-size:11px;font-weight:750}
+.hero{background:radial-gradient(circle at 86% 28%,#f5d36c 0,#f9eabc 26%,#fffaf0 60%);padding:86px 0 84px;border-bottom:1px solid var(--border)}
+.eyebrow{color:var(--red);font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;margin-bottom:18px}
+h1{font-size:clamp(42px,6.6vw,79px);letter-spacing:-.065em;line-height:1.02;font-weight:850;max-width:13em}
+.lead{font-size:clamp(17px,2.2vw,22px);color:var(--soft);max-width:44em;margin-top:22px}
+.ctas{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:7px;font-weight:700;font-size:15px;text-decoration:none}
+.btn-solid{background:var(--ink);color:#fff7e6}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+.chip{border:1px solid var(--border);background:var(--white);border-radius:99px;padding:5px 13px;font-size:12.5px;font-weight:650}
+section{padding:70px 0;border-bottom:1px solid var(--border)}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);font-weight:800}
+h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.048em;line-height:1.08;margin:10px 0 12px}
+.deck{font-size:18px;color:var(--soft);max-width:46em}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:34px}
+.card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:27px;min-height:220px}
+.card .num{color:var(--red);font-size:12px;font-weight:850}
+.card h3{font-size:23px;letter-spacing:-.03em;margin:8px 0 10px;line-height:1.15}
+.card p{font-size:15px;color:var(--soft)}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--cream);border-radius:5px;padding:3px 8px;margin-bottom:10px}
+.card a{font-weight:700;font-size:14px;text-decoration:none;color:var(--red)}
+.loop{display:flex;gap:0;flex-wrap:wrap;margin-top:30px;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.loop div{flex:1;min-width:140px;background:var(--white);padding:18px;border-right:1px solid var(--border)}
+.loop div:last-child{border-right:none}
+.loop b{display:block;font-size:15px}
+.loop span{font-size:13px;color:var(--soft)}
+.plan{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;margin-top:34px}
+.step{border-top:1px solid var(--border);padding:16px 0;display:grid;grid-template-columns:85px 1fr;gap:14px}
+.step .wk{color:var(--red);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding-top:3px}
+.step h4{font-size:17px;margin-bottom:4px}
+.step p{font-size:14.5px;color:var(--soft)}
+.mrow{display:flex;border-top:1px solid var(--border);padding:13px 0;font-size:15px}
+.mrow .lab{width:110px;flex:none;color:var(--red);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.08em;padding-top:3px}
+.callout{background:var(--cream);border-left:4px solid var(--red);padding:23px;font-size:17px;margin-top:34px}
+.ctaband{background:var(--ink);color:#fff7e6;padding:64px 0}
+.ctaband h2{color:#fff7e6}
+.ctaband .deck{color:#e8dcc4}
+.btn-gold{background:var(--gold);color:var(--ink);margin-top:24px}
+footer{background:#211b17;color:#cabba7;font-size:12px;padding:26px 0}
+.foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){.cards{grid-template-columns:1fr}.plan{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="sitebar">
+  <div class="brand">NIKHIL KHEDKAR</div>
+  <div class="bar-meta">TEAMBOTICS · TORONTO</div>
+</div>
+<main class="wrap">
+  <div class="badge">PREPARED FOR THIS ROLE</div>
+  <div class="kicker">COOKUNITY — AI NATIVE ENGINEER</div>
+  <h1>Map the work. Redesign it. Ship it. Own it.</h1>
+  <p class="deck">The number-one skill in this posting — take a messy real-world workflow, understand it deeply, and transform it — is my practice. At Best Buy I transformed a service operation's workflow and its measurement: turnaround from about five business days to under 48 hours, NPS leading 16 consecutive months. At TeamBotics I run the same loop for clients: embed, map, design the future state, build, and own it in production behind evals and regression tests.</p>
+  <div class="rule"></div>
+
+  <h2>How I work</h2>
+  <div class="grid">
+      <div class="card"><div class="num">01</div><h3>Discover and design</h3><p>Stakeholder interviews and end-to-end workflow mapping first: data flows, decision points, handoffs, bottlenecks — then the future state, with a business case in time saved, errors reduced and decisions improved.</p></div>
+      <div class="card"><div class="num">02</div><h3>Agent, app, or human — judged per step</h3><p>Agentic where reasoning earns it, deterministic where reliability matters, a person in the loop where judgment is the point. 4Age, my published protocol, is that judgment as a reusable pattern.</p></div>
+      <div class="card"><div class="num">03</div><h3>Run and improve</h3><p>Production ownership with monitoring, KPIs and evals — regression tests after model updates, prompt changes and data shifts, and the patterns documented as playbooks the team keeps.</p></div>
+  </div>
+
+  <h2>Evidence</h2>
+  <div class="grid">
+      <a class="card" href="https://ltbbuddy.ca"><span class="status">(LIVE)</span><h3>LTB Buddy</h3><p>A messy workflow transformed: tribunal intake redesigned with the clinics who run it; portal assistant tested against the live system, 55 of 55 suites.</p></a>
+      <a class="card" href="https://nikdesign.ca"><span class="status">(MEASURED RESULTS)</span><h3>Best Buy Operations</h3><p>Workflow and measurement redesign in a high-volume service operation: turnaround to under 48 hours; NPS led every month for 16 months.</p></a>
+      <a class="card" href="https://github.com/nickhilster/plex-media-workflows"><span class="status">(LIVE)</span><h3>Plex MCP Bridge</h3><p>A Model Context Protocol server in production: 48 tools wiring APIs, a legacy system and an authenticated perimeter together.</p></a>
+      <a class="card" href="https://fielo-bot.teambotics.app"><span class="status">(DEPLOYED FOR A CLIENT)</span><h3>Fielo Chatbot</h3><p>An agent-powered workflow shipped for a client's customers — evaluated 16 of 16 live, owned in production.</p></a>
+      <a class="card" href="https://github.com/nickhilster/4age"><span class="status">(PUBLIC)</span><h3>4Age</h3><p>A published protocol for human-approved agent communication — the human-in-the-loop pattern, documented as a playbook.</p></a>
+      <a class="card" href="https://muse.teambotics.app/seniors"><span class="status">(LIVE)</span><h3>Muse for Seniors</h3><p>Teaching non-technical people to use AI effectively, embodied as a product people operate on their own.</p></a>
+  </div>
+
+  <h2>Measured results</h2>
+  <div class="metrics">
+      <div class="metric"><div class="big">&lt;48 hrs</div><div class="lbl">device turnaround — from about five business days</div></div>
+      <div class="metric"><div class="big">16 months</div><div class="lbl">NPS led every month — Best Buy service operation</div></div>
+      <div class="metric"><div class="big">16 / 16</div><div class="lbl">live evaluation — client chatbot, pre-launch</div></div>
+      <div class="metric"><div class="big">55 / 55</div><div class="lbl">test suites — assistant vs. the live portal</div></div>
+  </div>
+
+  <div class="callout">
+    <p><strong>Available December 2026.</strong> Toronto-based and available to start immediately. Every card above opens the working product or its public record.</p>
+  </div>
+
+  <div class="cta">
+    <h2>The full record is one click away</h2>
+    <p>The resume for this role is linked below, and my portfolio is at <a href="https://nikdesign.ca">nikdesign.ca</a>.</p>
+    <div class="cta-links">
+      <a class="btn" href="RESUME_PDF_URL">Download the resume (PDF)</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a>
+    </div>
+  </div>
+
+  <div class="foot">
+    Nikhil Khedkar · Founder, TeamBotics · Toronto · nikhil.d.khedkar@gmail.com<br>
+    This page was prepared with AI assistance under Nikhil Khedkar's direction, and is disclosed as such.
+  </div>
+</main>
+</body>
+</html>
