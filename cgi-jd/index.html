@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikhil Khedkar — Cgi Application</title>
+<style>
+:root{--paper:#fffaf0;--cream:#f9edce;--ink:#302923;--soft:#665950;--gold:#e9b642;--gold2:#f2d480;--red:#a53e2e;--border:#d6cbb7;--white:#fffefb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.53}
+a{color:inherit}
+.shell{max-width:1110px;margin:0 auto;padding:0 28px}
+.sitebar{background:var(--white);border-bottom:1px solid var(--border)}
+.sitebar-in{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+.wordmark{font-size:17px;font-weight:850;letter-spacing:-.04em}
+.wordmark small{display:block;font-size:10.5px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+nav{display:flex;gap:20px;font-size:13px;font-weight:650}
+nav a{text-decoration:none}
+.pill{background:#f7df9b;border-radius:99px;padding:5px 12px;font-size:11px;font-weight:750}
+.hero{background:radial-gradient(circle at 86% 28%,#f5d36c 0,#f9eabc 26%,#fffaf0 60%);padding:86px 0 84px;border-bottom:1px solid var(--border)}
+.eyebrow{color:var(--red);font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;margin-bottom:18px}
+h1{font-size:clamp(42px,6.6vw,79px);letter-spacing:-.065em;line-height:1.02;font-weight:850;max-width:13em}
+.lead{font-size:clamp(17px,2.2vw,22px);color:var(--soft);max-width:44em;margin-top:22px}
+.ctas{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:7px;font-weight:700;font-size:15px;text-decoration:none}
+.btn-solid{background:var(--ink);color:#fff7e6}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+.chip{border:1px solid var(--border);background:var(--white);border-radius:99px;padding:5px 13px;font-size:12.5px;font-weight:650}
+section{padding:70px 0;border-bottom:1px solid var(--border)}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);font-weight:800}
+h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.048em;line-height:1.08;margin:10px 0 12px}
+.deck{font-size:18px;color:var(--soft);max-width:46em}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:34px}
+.card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:27px;min-height:220px}
+.card .num{color:var(--red);font-size:12px;font-weight:850}
+.card h3{font-size:23px;letter-spacing:-.03em;margin:8px 0 10px;line-height:1.15}
+.card p{font-size:15px;color:var(--soft)}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--cream);border-radius:5px;padding:3px 8px;margin-bottom:10px}
+.card a{font-weight:700;font-size:14px;text-decoration:none;color:var(--red)}
+.loop{display:flex;gap:0;flex-wrap:wrap;margin-top:30px;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.loop div{flex:1;min-width:140px;background:var(--white);padding:18px;border-right:1px solid var(--border)}
+.loop div:last-child{border-right:none}
+.loop b{display:block;font-size:15px}
+.loop span{font-size:13px;color:var(--soft)}
+.plan{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;margin-top:34px}
+.step{border-top:1px solid var(--border);padding:16px 0;display:grid;grid-template-columns:85px 1fr;gap:14px}
+.step .wk{color:var(--red);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding-top:3px}
+.step h4{font-size:17px;margin-bottom:4px}
+.step p{font-size:14.5px;color:var(--soft)}
+.mrow{display:flex;border-top:1px solid var(--border);padding:13px 0;font-size:15px}
+.mrow .lab{width:110px;flex:none;color:var(--red);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.08em;padding-top:3px}
+.callout{background:var(--cream);border-left:4px solid var(--red);padding:23px;font-size:17px;margin-top:34px}
+.ctaband{background:var(--ink);color:#fff7e6;padding:64px 0}
+.ctaband h2{color:#fff7e6}
+.ctaband .deck{color:#e8dcc4}
+.btn-gold{background:var(--gold);color:var(--ink);margin-top:24px}
+footer{background:#211b17;color:#cabba7;font-size:12px;padding:26px 0}
+.foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){.cards{grid-template-columns:1fr}.plan{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="sitebar">
+  <div class="brand">NIKHIL KHEDKAR</div>
+  <div class="bar-meta">TEAMBOTICS · TORONTO</div>
+</div>
+<main class="wrap">
+  <div class="badge">PREPARED FOR THIS ROLE</div>
+  <div class="kicker">CGI — MICROSOFT COPILOT STUDIO DEVELOPER (REQ J0926-1736)</div>
+  <h1>Agents for service, HR, support and process — built, governed, handed over.</h1>
+  <p class="deck">My shipped record covers the four purposes in this posting, one for one: a live agent for customer service, an onboarding agent workflow for HR, a staff support assistant for IT and service teams, and a compliance-governed agent for business process automation. The craft is the conversational layer — grounding, prompt engineering, testing, governance — and the delivery always ends with the client's teams able to run it.</p>
+  <div class="rule"></div>
+
+  <h2>How I work</h2>
+  <div class="grid">
+      <div class="card"><div class="num">01</div><h3>The conversational layer is the craft</h3><p>Topics, actions, grounding and retrieval — the agent model is the same discipline on every platform I have shipped on: design the conversation, ground it in enterprise data, test it against reality.</p></div>
+      <div class="card"><div class="num">02</div><h3>Governance designed in</h3><p>Human approval gates, refusal design and routing to legal review are features I build into agents, not policies I write about them afterward.</p></div>
+      <div class="card"><div class="num">03</div><h3>Knowledge transfer is delivery</h3><p>Documentation, training and coaching ship with the solution — a team of 18 through a workflow change at Best Buy; a client's teams across three initiatives at RBH.</p></div>
+  </div>
+
+  <h2>Evidence</h2>
+  <div class="grid">
+      <a class="card" href="https://rbh.teambotics.app"><span class="status">(SUBMITTED PROTOTYPE)</span><h3>RBH Marketer Agent</h3><p>Business process automation with human compliance review as a designed step — refuses non-compliant requests, routes them to legal review.</p></a>
+      <a class="card" href="https://ltbbuddy.ca"><span class="status">(LIVE)</span><h3>LTB Buddy</h3><p>Customer service: a conversational agent guiding people through a tribunal process, with a staff review tool; portal suites 55 of 55.</p></a>
+      <a class="card" href="https://fielo-bot.teambotics.app"><span class="status">(DEPLOYED FOR A CLIENT)</span><h3>Fielo Chatbot</h3><p>An agent grounded in a client's own 164-page corpus, evaluated 16 of 16 live before customers met it.</p></a>
+      <a class="card" href="https://teambotics.app"><span class="status">(DELIVERED AT RBH)</span><h3>Onboarder — M365 Copilot</h3><p>HR onboarding as an agent workflow, built on Microsoft 365 Copilot inside a regulated client's approved stack.</p></a>
+      <a class="card" href="https://github.com/nickhilster/4age"><span class="status">(PUBLIC)</span><h3>4Age</h3><p>A published protocol for human-approved agent communication — the governance layer for agents in production.</p></a>
+      <a class="card" href="https://muse.teambotics.app/seniors"><span class="status">(LIVE)</span><h3>Muse for Seniors</h3><p>Conversational design for non-technical users — documentation and training embodied in the product itself.</p></a>
+  </div>
+
+  <h2>Measured results</h2>
+  <div class="metrics">
+      <div class="metric"><div class="big">16 / 16</div><div class="lbl">live evaluation — client chatbot, pre-launch</div></div>
+      <div class="metric"><div class="big">55 / 55</div><div class="lbl">test suites — portal assistant vs. the live system</div></div>
+      <div class="metric"><div class="big">18</div><div class="lbl">team led through a workflow change — Best Buy</div></div>
+      <div class="metric"><div class="big">16 months</div><div class="lbl">NPS led every month — staff enablement that held</div></div>
+  </div>
+
+  <div class="callout">
+    <p><strong>Available December 2026.</strong> Toronto-based and available to start immediately. Every card above opens the working product or its public record.</p>
+  </div>
+
+  <div class="cta">
+    <h2>The full record is one click away</h2>
+    <p>The resume for this role is linked below, and my portfolio is at <a href="https://nikdesign.ca">nikdesign.ca</a>.</p>
+    <div class="cta-links">
+      <a class="btn" href="RESUME_PDF_URL">Download the resume (PDF)</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a>
+    </div>
+  </div>
+
+  <div class="foot">
+    Nikhil Khedkar · Founder, TeamBotics · Toronto · nikhil.d.khedkar@gmail.com<br>
+    This page was prepared with AI assistance under Nikhil Khedkar's direction, and is disclosed as such.
+  </div>
+</main>
+</body>
+</html>
