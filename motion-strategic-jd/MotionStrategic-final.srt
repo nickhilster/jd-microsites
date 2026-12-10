@@ -1,0 +1,127 @@
+1
+00:00:00,100 --> 00:00:02,500
+[CREATIVE] The insight is in a spreadsheet.
+
+2
+00:00:02,800 --> 00:00:05,300
+[MEDIA] The decision was made yesterday.
+
+3
+00:00:05,700 --> 00:00:08,700
+[THE AGENT] And nobody can agree why the ad worked.
+
+4
+00:00:09,000 --> 00:00:12,600
+[NARRATOR] Motion calls that a broken creative process.
+
+5
+00:00:13,100 --> 00:00:15,500
+[NARRATOR] Nikhil Khedkar has lived inside it.
+
+6
+00:00:16,100 --> 00:00:19,400
+[CREATIVE] Toronto. Paid Facebook. Groups. Promoters. One loop.
+
+7
+00:00:19,700 --> 00:00:23,600
+[NARRATOR] At Techedelic, it was his own money, and it was profitable.
+
+8
+00:00:24,000 --> 00:00:27,300
+[NARRATOR] When the creative was wrong, targeting could not save it.
+
+9
+00:00:27,500 --> 00:00:31,400
+[NARRATOR] When it was right, the community carried it further than the budget did.
+
+10
+00:00:31,700 --> 00:00:34,400
+[THE AGENT] Creative was always the lever.
+
+11
+00:00:35,200 --> 00:00:38,000
+[THE AGENT] The system for knowing why was missing.
+
+12
+00:00:38,700 --> 00:00:44,200
+[MEDIA] Eighteen people. Five business days. Under forty-eight hours.
+
+13
+00:00:44,500 --> 00:00:50,800
+[NARRATOR] At Best Buy, Nik rebuilt the service process and led on NPS for sixteen consecutive months.
+
+14
+00:00:51,100 --> 00:00:55,300
+[NARRATOR] Not by pushing people harder. By making the right next step visible.
+
+15
+00:00:56,000 --> 00:01:00,200
+[MEDIA] Three initiatives. One regulated enterprise.
+
+16
+00:01:00,800 --> 00:01:05,100
+[THE AGENT] Copilot prototypes. Guided flows.
+
+17
+00:01:06,600 --> 00:01:10,100
+[THE AGENT] A marketer agent with human compliance review.
+
+18
+00:01:10,900 --> 00:01:14,700
+[NARRATOR] At RBH, the tool was never the hard part.
+
+19
+00:01:15,300 --> 00:01:16,700
+[NARRATOR] Adoption was.
+
+20
+00:01:17,600 --> 00:01:18,900
+[THE AGENT] Context in.
+
+21
+00:01:19,000 --> 00:01:20,200
+[MEDIA] Receipts out.
+
+22
+00:01:20,400 --> 00:01:21,900
+[CREATIVE] Judgment stays human.
+
+23
+00:01:22,600 --> 00:01:28,500
+[NARRATOR] Today, through TeamBotics, Nik builds the agents and workflows underneath that change:
+
+24
+00:01:28,800 --> 00:01:34,800
+[NARRATOR] grounded systems, evaluated against real work, designed so people actually use them.
+
+25
+00:01:35,500 --> 00:01:37,900
+[CREATIVE] Ten to thirty strategic accounts.
+
+26
+00:01:38,200 --> 00:01:41,200
+[MEDIA] Different teams. Different languages.
+
+27
+00:01:41,600 --> 00:01:44,600
+[THE AGENT] One customer context, compounding.
+
+28
+00:01:45,300 --> 00:01:47,800
+[NARRATOR] That is the work Nik wants to do at Motion.
+
+29
+00:01:48,000 --> 00:01:53,900
+[NARRATOR] Learn the business properly. Rebuild the creative testing process with the people who use it.
+
+30
+00:01:54,300 --> 00:01:56,800
+[NARRATOR] And stay until the new way sticks.
+
+31
+00:01:57,700 --> 00:02:00,600
+[NARRATOR] Creative strategy, as an operating system.
+
+32
+00:02:01,100 --> 00:02:04,800
+[NARRATOR] Nikhil Khedkar. Toronto. Let’s talk.
