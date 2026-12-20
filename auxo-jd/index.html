@@ -1,57 +1,61 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil Khedkar — Product Manager, Data & AI (Commercial & Enterprise), via Auxo</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil Khedkar — Product Manager, Data & AI (Commercial & Enterprise), via Auxo</title>
 <style>
   :root{
-    --paper:#fffaf0; --cream:#f9edce; --ink:#302923; --soft:#665950;
-    --gold:#e9b642; --gold2:#f2d480; --red:#a53e2e; --border:#d6cbb7; --white:#fffefb;
+    --paper:#ffffff; --ink:#151515; --soft:#5a5a5a;
+    --mint:#14faba; --border:#e2e2e2; --panel:#f7f7f7; --black:#151515;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.53;-webkit-font-smoothing:antialiased}
-  a{color:var(--red)}
-  .shell{max-width:1110px;margin:0 auto;padding:0 28px}
-  .sitebar{background:var(--white);border-bottom:1px solid var(--border);padding:16px 0}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Montserrat',system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--ink)}
+  .shell{max-width:1180px;margin:0 auto;padding:0 32px}
+  .announce{background:var(--mint);color:#000;text-align:center;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:10px 16px}
+  .sitebar{background:#fff;border-bottom:1px solid var(--border);padding:20px 0}
   .sitebar .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-  .wordmark{font-size:17px;font-weight:850;letter-spacing:-.04em}
-  .wordmark small{display:block;font-size:11px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
-  .badge{font-size:11px;font-weight:700;background:#f7df9b;border-radius:99px;padding:5px 12px;letter-spacing:.04em}
-  .hero{padding:86px 0 84px;background:radial-gradient(circle at 86% 28%, #f5d36c 0, #f9eabc 26%, #fffaf0 60%)}
-  .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:var(--red);margin:0 0 18px}
-  h1{font-size:clamp(42px,6.6vw,79px);letter-spacing:-.065em;line-height:1.02;margin:0 0 22px;max-width:16ch}
-  .lead{font-size:clamp(17px,2.2vw,22px);max-width:58ch;margin:0;color:var(--ink)}
-  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
-  .chip{font-size:12.5px;font-weight:650;border:1px solid var(--ink);border-radius:99px;padding:6px 14px;background:transparent}
-  .chip.solid{background:var(--ink);color:#fff7e6;border-color:var(--ink)}
-  section{padding:70px 0;border-bottom:1px solid var(--border)}
-  .kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);font-weight:800;margin:0 0 10px}
-  h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.048em;line-height:1.08;margin:0 0 14px;max-width:24ch}
-  .deck{font-size:18px;color:var(--soft);max-width:62ch;margin:0 0 34px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
-  .card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:27px;min-height:220px}
-  .card .num{font-size:12px;font-weight:850;color:var(--red);display:block;margin-bottom:10px}
-  .card .tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);border:1px solid var(--border);border-radius:99px;padding:3px 10px;margin-bottom:12px}
-  .card h3{font-size:23px;letter-spacing:-.03em;margin:0 0 8px;line-height:1.15}
-  .card p{margin:0;color:var(--soft);font-size:15.5px}
-  .card a{display:inline-block;margin-top:12px;font-weight:700;font-size:14.5px;text-decoration:none;border-bottom:1px solid var(--gold)}
-  .method{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--white)}
-  .method div{flex:1 1 150px;padding:20px 22px;border-right:1px solid var(--border)}
+  .wordmark{font-size:18px;font-weight:800;letter-spacing:.02em;text-transform:uppercase}
+  .wordmark small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-top:3px}
+  .badge{font-size:10.5px;font-weight:700;background:var(--black);color:#fff;border-radius:0;padding:8px 14px;letter-spacing:.12em;text-transform:uppercase}
+  .hero{padding:96px 0 88px;background:#fff}
+  .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.18em;font-weight:700;color:var(--ink);margin:0 0 20px}
+  .eyebrow::after{content:"";display:block;width:46px;height:4px;background:var(--mint);margin-top:14px}
+  h1{font-size:clamp(40px,6.2vw,72px);font-weight:800;letter-spacing:-.01em;line-height:1.05;margin:0 0 24px;max-width:15ch;text-transform:none}
+  .lead{font-size:clamp(16px,2vw,20px);font-weight:500;max-width:60ch;margin:0;color:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+  .chip{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);border-radius:0;padding:8px 15px;background:transparent}
+  .chip.solid{background:var(--ink);color:#fff;border-color:var(--ink)}
+  section{padding:76px 0;border-bottom:1px solid var(--border)}
+  .kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);font-weight:700;margin:0 0 12px}
+  h2{font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:-.01em;line-height:1.12;margin:0 0 16px;max-width:26ch}
+  .deck{font-size:17px;color:var(--soft);max-width:64ch;margin:0 0 36px;font-weight:500}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0;border-top:1px solid var(--border);border-left:1px solid var(--border)}
+  .card{background:#fff;border-right:1px solid var(--border);border-bottom:1px solid var(--border);padding:30px;min-height:220px}
+  .card .num{font-size:12px;font-weight:800;color:var(--ink);display:block;margin-bottom:12px}
+  .card .num::after{content:"";display:block;width:26px;height:3px;background:var(--mint);margin-top:8px}
+  .card .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border:1px solid var(--border);border-radius:0;padding:4px 10px;margin-bottom:14px}
+  .card h3{font-size:21px;font-weight:700;letter-spacing:-.01em;margin:0 0 10px;line-height:1.2}
+  .card p{margin:0;color:var(--soft);font-size:15px;font-weight:500}
+  .card a{display:inline-block;margin-top:14px;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid var(--mint)}
+  .method{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--border);background:#fff}
+  .method div{flex:1 1 150px;padding:22px 24px;border-right:1px solid var(--border)}
   .method div:last-child{border-right:none}
-  .method .step{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}
+  .method .step{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);display:block;margin-bottom:8px}
   .method .what{font-weight:700;font-size:16px}
-  .callout{background:var(--cream);border-left:4px solid var(--red);padding:23px;font-size:17px;margin-top:15px}
+  .callout{background:var(--panel);border-left:4px solid var(--mint);padding:26px;font-size:16.5px;margin-top:28px}
   .callout p{margin:0}
-  .plan{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-  .week-row{display:flex;gap:18px;padding:16px 0;border-top:1px solid var(--border)}
-  .week-row .when{flex:0 0 85px;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red);padding-top:3px}
-  .week-row p{margin:0;color:var(--soft);font-size:15.5px}
+  .plan{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  .week-row{display:flex;gap:18px;padding:18px 0;border-top:1px solid var(--border)}
+  .week-row .when{flex:0 0 88px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);padding-top:3px}
+  .week-row p{margin:0;color:var(--soft);font-size:15px;font-weight:500}
   .week-row strong{color:var(--ink)}
   @media (max-width:760px){.plan{grid-template-columns:1fr}}
-  .cta{background:var(--ink);color:#fff7e6;padding:64px 0}
-  .cta h2{color:#fff7e6}
-  .cta p{color:#e8dcc4;max-width:58ch;font-size:17px}
-  .cta a.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:750;text-decoration:none;padding:13px 26px;border-radius:7px;margin-top:12px}
-  footer{background:#211b17;color:#cabba7;font-size:12.5px;padding:26px 0}
+  .cta{background:var(--black);color:#fff;padding:72px 0}
+  .cta h2{color:#fff}
+  .cta p{color:#d9d9d9;max-width:58ch;font-size:17px;font-weight:500}
+  .cta a.btn{display:inline-block;background:var(--mint);color:#000;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:15px 30px;border-radius:0;margin-top:14px}
+  footer{background:var(--black);color:#bdbdbd;font-size:12.5px;padding:30px 0;border-top:1px solid #2c2c2c}
   footer .shell{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-  footer a{color:var(--gold2)}
+  footer a{color:var(--mint)}
 </style></head><body>
+<div class="announce">Applicant evidence page — Nikhil Khedkar · Product Manager, Data &amp; AI</div>
 <!-- auxo-jd-2026-12-20 -->
 <header class="sitebar"><div class="shell"><div class="wordmark">NK / Nikhil Khedkar<small>Applicant evidence · Product Manager, Data &amp; AI — Commercial &amp; Enterprise portfolio (via Auxo)</small></div><span class="badge">DATA &amp; AI PRODUCT OWNERSHIP · MEASURED ADOPTION · RESPONSIBLE AI</span></div></header>
 
