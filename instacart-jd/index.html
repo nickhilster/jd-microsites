@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The agent is only as good as the evals that grade it — Nikhil Khedkar</title>
+<!-- instacart-jd-2026-12-20 -->
+<style>
+:root{--paper:#fffaf0;--cream:#f9edce;--ink:#302923;--soft:#665950;--gold:#e9b642;--gold2:#f2d480;--red:#a53e2e;--border:#d6cbb7;--white:#fffefb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Georgia,'Times New Roman',serif}
+a{color:var(--red)}
+.sitebar{background:var(--ink);color:var(--cream);padding:10px 20px;font:600 12px/1.4 -apple-system,'Segoe UI',sans-serif;letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sitebar a{color:var(--gold2);text-decoration:none}
+.hero{background:radial-gradient(720px 340px at 18% 0%,var(--gold2),transparent 65%),linear-gradient(180deg,var(--cream),var(--paper));padding:56px 20px 40px;border-bottom:1px solid var(--border)}
+.wrap{max-width:960px;margin:0 auto}
+.eyebrow{font:700 12px/1.4 -apple-system,'Segoe UI',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.08;margin:0 0 18px;font-weight:700}
+.lede{font-size:clamp(17px,2.4vw,21px);color:var(--soft);max-width:46em;margin:0}
+.chips{margin:22px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:600 12px/1 -apple-system,'Segoe UI',sans-serif;letter-spacing:.06em;background:var(--white);border:1px solid var(--border);border-radius:999px;padding:8px 13px;color:var(--ink)}
+main{padding:34px 20px 10px}
+h2{font-size:26px;margin:34px 0 6px}
+.sub{color:var(--soft);margin:0 0 18px;max-width:44em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:20px}
+.card .num{font:700 12px/1 -apple-system,'Segoe UI',sans-serif;letter-spacing:.16em;color:var(--gold);margin:0 0 10px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font:700 10.5px/1 -apple-system,'Segoe UI',sans-serif;letter-spacing:.12em;color:var(--red);border:1px solid var(--red);border-radius:999px;padding:4px 8px;margin:0 0 10px;text-transform:uppercase}
+.card .links{margin-top:12px;font:600 13px/1.5 -apple-system,'Segoe UI',sans-serif}
+.method{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.method div{flex:1 1 150px;background:var(--white);padding:16px;border-right:1px solid var(--border)}
+.method div:last-child{border-right:0}
+.method b{display:block;font:700 12px/1.3 -apple-system,'Segoe UI',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.method span{color:var(--soft);font-size:14.5px}
+.callout{background:var(--cream);border:1px solid var(--border);border-radius:14px;padding:22px;margin:26px 0}
+.callout h3{margin:0 0 8px;font-size:19px}
+.callout p{margin:0;color:var(--soft)}
+.plan{border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.plan .row{display:flex;gap:16px;background:var(--white);padding:15px 18px;border-bottom:1px solid var(--border)}
+.plan .row:last-child{border-bottom:0}
+.plan .when{flex:0 0 108px;font:700 12px/1.5 -apple-system,'Segoe UI',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.plan .what{color:var(--soft)}
+.plan .what b{color:var(--ink)}
+.cta{background:var(--ink);color:var(--cream);border-radius:16px;padding:30px 24px;margin:36px 0 10px}
+.cta h2{color:var(--white);margin:0 0 8px}
+.cta p{margin:0 0 14px;color:var(--cream)}
+.cta a{display:inline-block;background:var(--gold);color:var(--ink);font:700 14px/1 -apple-system,'Segoe UI',sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none;margin-right:10px}
+footer{padding:26px 20px 40px;color:var(--soft);font-size:13.5px}
+footer .wrap{border-top:1px solid var(--border);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="sitebar"><span>Nikhil Khedkar · TeamBotics</span><span><a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a> · <a href="https://github.com/nickhilster">GitHub</a> · <a href="https://www.teambotics.app/">teambotics.app</a></span></div>
+
+<header class="hero"><div class="wrap">
+<p class="eyebrow">For the Senior Product Manager, Persistent Agents, Platform role</p>
+<h1>A product manager who never sleeps still needs a standard to be graded against.</h1>
+<p class="lede">Instacart is building a persistent agent that does a product manager's job — keeping context, running a domain continuously, starting with payments. The model is not the scarce part. The scarce part is the discipline around it: defining what good work looks like, grading the agent against that definition honestly, and deciding what it may do alone and what evidence earns it more room. That discipline is not my pitch. It is what my products already run on, in production, in a regulated domain.</p>
+<div class="chips"><span class="chip">Evaluation-first releases</span><span class="chip">Persistent agent systems</span><span class="chip">Safe-autonomy design</span><span class="chip">Regulated-domain products</span><span class="chip">Toronto, Canada</span></div>
+</div></header>
+
+<main><div class="wrap">
+
+<h2>Three working principles</h2>
+<p class="sub">How I run agents that hold a job — each one shipped, not theorized.</p>
+<div class="cards">
+  <div class="card"><p class="num">01</p><h3>Define good, then grade against it</h3><p>Good work gets written down as evaluation sets before the agent is trusted with more of it. At LTB Buddy, every release passes golden evaluation sets, frozen test sets and sealed blind test sets behind a fail-closed gate. I write the evalsets myself, and automated judges are calibrated against human labels before a score counts. Offline results are then checked against what users actually do after release.</p></div>
+  <div class="card"><p class="num">02</p><h3>Autonomy is earned with evidence</h3><p>What an agent may do alone, what needs a human, and what evidence moves it up a rung are decided in advance, in writing — not discovered after an incident. My 4Age protocol drafts agent messages from evidence and never sends without human approval. In a domain that moves money, the autonomy ladder is the product's safety case, and it is designed before the first action, not after the first failure.</p></div>
+  <div class="card"><p class="num">03</p><h3>The learning loop is the product</h3><p>Traces, expert feedback and failures decide the next change — context, tools, prompts, or the model — and every model change triggers a full re-run of the evaluation sets, because a new model is a new product until the evals say otherwise. A corpus-grounded chatbot I built scored 14 of 16 on first evaluation; the two failures became the fix list, and it re-evaluated to 16 of 16.</p></div>
+</div>
+
+<h2>Evidence</h2>
+<p class="sub">Working systems, with demos. Every claim below resolves to something you can open.</p>
+<div class="cards">
+  <div class="card"><span class="tag">In production</span><h3>LTB Buddy</h3><p>An agentic product running live in a regulated domain — grounded Ontario tenancy information, where a wrong answer can cost someone their home. It ships only through golden, frozen and sealed blind evaluation sets behind a fail-closed release gate: the evaluation paragraph of this job posting, running as a production discipline.</p><p class="links"><a href="https://ltbbuddy.ca">ltbbuddy.ca</a> · <a href="https://youtu.be/8xOBq0e6YRY">Tenant tour (video)</a> · <a href="https://youtu.be/3TcT-xHMo40">Clinic review (video)</a></p></div>
+  <div class="card"><span class="tag">Working system</span><h3>Standing Agents</h3><p>An operating system for persistent agents: bounded runs on triggers and schedules, with checkpoints, provenance records and structured human handoffs — an agent that keeps context over time and runs a domain continuously, owned end to end including its results. The product category this role is building, already running in my own practice.</p><p class="links"><a href="https://www.teambotics.app/">teambotics.app</a></p></div>
+  <div class="card"><span class="tag">Public · MIT</span><h3>DyKnow</h3><p>Knowledge governance for agent teams: watches approved sources, detects when shared knowledge goes stale, drafts the update and routes it through human review with an audit log. CLI, MCP server with 10 tools, VS Code extension; 245 automated tests, CI on Linux, macOS and Windows. Agent output routed through human judgment, with a record.</p><p class="links"><a href="https://github.com/nickhilster/DyKnow">github.com/nickhilster/DyKnow</a></p></div>
+  <div class="card"><span class="tag">Public · MIT</span><h3>Claim Checker</h3><p>Verification where every claim is atomic, hyperlinked to a primary source, and independence-grouped — and anything that cannot be sourced is not published. Cite or abstain, with a right of reply and a published corrections protocol. Rigor with evidence, in a system that acts on it.</p><p class="links"><a href="https://verify.teambotics.app">verify.teambotics.app</a> · <a href="https://github.com/Teambotics-Inc/claim-checker">Source</a></p></div>
+  <div class="card"><span class="tag">Published extension</span><h3>CodeBuddy</h3><p>A VS Code extension and MCP server coordinating multiple coding agents on one codebase — file locking, structured handoffs, shared context. Building with coding agents every day is a team practice with review built in, not a solo habit.</p><p class="links"><a href="https://www.teambotics.app/">teambotics.app</a></p></div>
+  <div class="card"><span class="tag">Live</span><h3>RyFine</h3><p>A prompt-refinement product that turns rough intent into structured, provider-ready instructions, with inspectable prompt assembly and privacy-first options. A disciplined workflow, packaged so it repeats identically for anyone who runs it — the repeatability this role needs across domains.</p><p class="links"><a href="https://www.ryfine.app/">ryfine.app</a> · <a href="https://youtu.be/1i-Uy-oPmP8">Demo (video)</a></p></div>
+</div>
+
+<div class="callout"><h3>The regulated rooms</h3><p>At Rothmans, Benson and Hedges (a Philip Morris International affiliate), I led AI enablement inside a regulated enterprise — Microsoft 365 Copilot prototypes including the <a href="https://youtu.be/oDcXn4t1ZMA">RBH Marketer Agent</a>, whose drafts require human compliance review, plus prompt libraries and a 90-day roadmap. At Best Buy Canada I led two teams totalling 18 people; the operation led company NPS rankings every month from November 2022 through February 2024, and a service redesign I led cut repair turnaround from roughly five business days to under 48 hours. Standards held in rooms where results were published monthly — the same scoreboard discipline I build into agent evaluation.</p></div>
+
+<h2>The method</h2>
+<p class="sub">The loop every agent product I ship runs on — and the loop a persistent PM agent needs.</p>
+<div class="method">
+  <div><b>Observe</b><span>Read the domain's feedback, data and traces before forming an opinion.</span></div>
+  <div><b>Specify</b><span>Write what good looks like as a spec and an evalset, with the domain's own experts.</span></div>
+  <div><b>Evaluate</b><span>Grade the agent against human-labelled cases; calibrate the judges before trusting them.</span></div>
+  <div><b>Gate</b><span>Releases and autonomy expand only through evidence — fail closed when the evidence is not there.</span></div>
+  <div><b>Improve</b><span>Failures become the fix list; re-evaluate on every change, including every new model.</span></div>
+</div>
+
+<h2>First 90 days in payments</h2>
+<p class="sub">How I would start — the domain is new to the agent and to me; the discipline is not.</p>
+<div class="plan">
+  <div class="row"><div class="when">Weeks 1–3</div><div class="what"><b>Learn the domain from the inside.</b> Work the payments queue alongside the Commerce Platform PMs until I can tell a good spec from a weak one the way they can. Baseline the outcomes the agent will be graded on: payment speed, cost, and PM time.</div></div>
+  <div class="row"><div class="when">Weeks 3–6</div><div class="what"><b>Write the first evalsets by hand.</b> With the payments leaders, turn their standard for good PM work into evalsets, and calibrate automated judges against their labels until the leaders trust the scores to predict real outcomes.</div></div>
+  <div class="row"><div class="when">Weeks 6–9</div><div class="what"><b>Set the autonomy ladder before wider action.</b> Decide with payments, risk and compliance partners what the agent may do alone, what needs approval, and what evidence earns it more autonomy — then run the agent behind those gates, reviewing traces weekly.</div></div>
+  <div class="row"><div class="when">Weeks 9–12</div><div class="what"><b>Expand by evidence, then make it repeatable.</b> Widen the agent's scope where the evals and the business results agree, and package what worked in payments as the pattern the next domain launches from — faster than the first.</div></div>
+</div>
+
+<div class="cta"><h2>The receipts are public. The standard is the product.</h2><p>Everything on this page is a working system you can open, run, or watch. If the standard an agent is graded against is the job, I have been doing that job — I would welcome the chance to walk through it.</p><a href="https://www.linkedin.com/in/nikhil-khedkar">Connect on LinkedIn</a><a href="https://github.com/nickhilster">GitHub</a></div>
+
+</div></main>
+
+<footer><div class="wrap">
+<p>Nikhil Khedkar · Founder, TeamBotics Inc. · Toronto, Ontario · nikhil.d.khedkar@gmail.com · Prepared for the Senior Product Manager, Persistent Agents, Platform role (Greenhouse Job 8487549 · Req PR00373). This page presents the applicant's own work and links; it is not affiliated with or endorsed by Instacart.</p>
+<p>AI disclosure: this page and the accompanying application materials were prepared with AI assistance, directed and reviewed by Nikhil Khedkar. The work described is his.</p>
+</div></footer>
+</body>
+</html>
