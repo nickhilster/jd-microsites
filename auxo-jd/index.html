@@ -1,59 +1,61 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil Khedkar — Product Manager, Data & AI (Commercial & Enterprise), via Auxo</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil Khedkar — Product Manager, Data & AI (Commercial & Enterprise), via Auxo</title>
 <style>
   :root{
-    --paper:#ffffff; --ink:#151515; --soft:#5a5a5a;
-    --mint:#14faba; --border:#e2e2e2; --panel:#f7f7f7; --black:#151515;
+    --paper:#ffffff; --ink:#1e273e; --soft:#6b7280;
+    --cyan:#12c9e3; --cyan-dark:#0da8c0; --border:#e4e7eb; --panel:#f0f2f4;
+    --grad:linear-gradient(135deg,#1e273e,#12c9e3);
+    --grad-hero:linear-gradient(135deg,rgba(30,39,62,.06),rgba(18,201,227,.08));
+    --grad-subtle:linear-gradient(180deg,#ffffff,#fafbfc);
+    --radius:12px;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Montserrat',system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:var(--ink)}
-  .shell{max-width:1180px;margin:0 auto;padding:0 32px}
-  .announce{background:var(--mint);color:#000;text-align:center;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:10px 16px}
-  .sitebar{background:#fff;border-bottom:1px solid var(--border);padding:20px 0}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--cyan-dark)}
+  .shell{max-width:1150px;margin:0 auto;padding:0 28px}
+  .announce{background:var(--grad);color:#fff;text-align:center;font-size:12px;font-weight:600;letter-spacing:.06em;padding:10px 16px}
+  .sitebar{background:#fff;border-bottom:1px solid var(--border);padding:18px 0}
   .sitebar .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-  .wordmark{font-size:18px;font-weight:800;letter-spacing:.02em;text-transform:uppercase}
-  .wordmark small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-top:3px}
-  .badge{font-size:10.5px;font-weight:700;background:var(--black);color:#fff;border-radius:0;padding:8px 14px;letter-spacing:.12em;text-transform:uppercase}
-  .hero{padding:96px 0 88px;background:#fff}
-  .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.18em;font-weight:700;color:var(--ink);margin:0 0 20px}
-  .eyebrow::after{content:"";display:block;width:46px;height:4px;background:var(--mint);margin-top:14px}
-  h1{font-size:clamp(40px,6.2vw,72px);font-weight:800;letter-spacing:-.01em;line-height:1.05;margin:0 0 24px;max-width:15ch;text-transform:none}
-  .lead{font-size:clamp(16px,2vw,20px);font-weight:500;max-width:60ch;margin:0;color:var(--ink)}
-  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
-  .chip{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);border-radius:0;padding:8px 15px;background:transparent}
+  .wordmark{font-size:18px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+  .wordmark small{display:block;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-top:2px}
+  .badge{font-size:11px;font-weight:600;background:var(--panel);color:var(--ink);border:1px solid var(--border);border-radius:99px;padding:6px 13px;letter-spacing:.03em}
+  .hero{padding:88px 0 80px;background:var(--grad-hero),var(--grad-subtle)}
+  .eyebrow{font-size:12.5px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--cyan-dark);margin:0 0 18px}
+  h1{font-size:clamp(40px,6vw,68px);font-weight:700;letter-spacing:-.03em;line-height:1.06;margin:0 0 22px;max-width:16ch}
+  .lead{font-size:clamp(16.5px,2.1vw,20.5px);max-width:60ch;margin:0;color:#3c4356;font-weight:450}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:30px}
+  .chip{font-size:12.5px;font-weight:600;border:1px solid var(--border);border-radius:99px;padding:7px 15px;background:#fff;color:var(--ink)}
   .chip.solid{background:var(--ink);color:#fff;border-color:var(--ink)}
-  section{padding:76px 0;border-bottom:1px solid var(--border)}
-  .kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);font-weight:700;margin:0 0 12px}
-  h2{font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:-.01em;line-height:1.12;margin:0 0 16px;max-width:26ch}
-  .deck{font-size:17px;color:var(--soft);max-width:64ch;margin:0 0 36px;font-weight:500}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0;border-top:1px solid var(--border);border-left:1px solid var(--border)}
-  .card{background:#fff;border-right:1px solid var(--border);border-bottom:1px solid var(--border);padding:30px;min-height:220px}
-  .card .num{font-size:12px;font-weight:800;color:var(--ink);display:block;margin-bottom:12px}
-  .card .num::after{content:"";display:block;width:26px;height:3px;background:var(--mint);margin-top:8px}
-  .card .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border:1px solid var(--border);border-radius:0;padding:4px 10px;margin-bottom:14px}
-  .card h3{font-size:21px;font-weight:700;letter-spacing:-.01em;margin:0 0 10px;line-height:1.2}
-  .card p{margin:0;color:var(--soft);font-size:15px;font-weight:500}
-  .card a{display:inline-block;margin-top:14px;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid var(--mint)}
-  .method{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--border);background:#fff}
-  .method div{flex:1 1 150px;padding:22px 24px;border-right:1px solid var(--border)}
+  section{padding:72px 0;border-bottom:1px solid var(--border)}
+  .kicker{font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--cyan-dark);font-weight:700;margin:0 0 10px}
+  h2{font-size:clamp(26px,3.5vw,40px);font-weight:700;letter-spacing:-.025em;line-height:1.1;margin:0 0 14px;max-width:25ch}
+  .deck{font-size:17.5px;color:var(--soft);max-width:63ch;margin:0 0 34px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:28px;min-height:220px;box-shadow:0 1px 2px rgba(30,39,62,.05)}
+  .card .num{font-size:12.5px;font-weight:700;color:var(--cyan-dark);display:block;margin-bottom:10px}
+  .card .tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:var(--panel);border-radius:99px;padding:4px 11px;margin-bottom:13px}
+  .card h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin:0 0 9px;line-height:1.16}
+  .card p{margin:0;color:var(--soft);font-size:15.5px}
+  .card a{display:inline-block;margin-top:13px;font-weight:600;font-size:14.5px;text-decoration:none;color:var(--cyan-dark);border-bottom:1px solid var(--cyan)}
+  .method{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:#fff}
+  .method div{flex:1 1 150px;padding:21px 23px;border-right:1px solid var(--border)}
   .method div:last-child{border-right:none}
-  .method .step{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);display:block;margin-bottom:8px}
+  .method .step{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan-dark);display:block;margin-bottom:6px}
   .method .what{font-weight:700;font-size:16px}
-  .callout{background:var(--panel);border-left:4px solid var(--mint);padding:26px;font-size:16.5px;margin-top:28px}
+  .callout{background:var(--panel);border-left:4px solid var(--cyan);border-radius:0 var(--radius) var(--radius) 0;padding:24px;font-size:16.5px;margin-top:26px}
   .callout p{margin:0}
-  .plan{display:grid;grid-template-columns:1fr 1fr;gap:44px}
-  .week-row{display:flex;gap:18px;padding:18px 0;border-top:1px solid var(--border)}
-  .week-row .when{flex:0 0 88px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);padding-top:3px}
-  .week-row p{margin:0;color:var(--soft);font-size:15px;font-weight:500}
+  .plan{display:grid;grid-template-columns:1fr 1fr;gap:42px}
+  .week-row{display:flex;gap:18px;padding:17px 0;border-top:1px solid var(--border)}
+  .week-row .when{flex:0 0 86px;font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--cyan-dark);padding-top:3px}
+  .week-row p{margin:0;color:var(--soft);font-size:15.5px}
   .week-row strong{color:var(--ink)}
   @media (max-width:760px){.plan{grid-template-columns:1fr}}
-  .cta{background:var(--black);color:#fff;padding:72px 0}
+  .cta{background:var(--grad);color:#fff;padding:66px 0}
   .cta h2{color:#fff}
-  .cta p{color:#d9d9d9;max-width:58ch;font-size:17px;font-weight:500}
-  .cta a.btn{display:inline-block;background:var(--mint);color:#000;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:15px 30px;border-radius:0;margin-top:14px}
-  footer{background:var(--black);color:#bdbdbd;font-size:12.5px;padding:30px 0;border-top:1px solid #2c2c2c}
+  .cta p{color:rgba(255,255,255,.88);max-width:58ch;font-size:17px}
+  .cta a.btn{display:inline-block;background:#fff;color:var(--ink);font-weight:700;text-decoration:none;padding:14px 28px;border-radius:var(--radius);margin-top:12px}
+  footer{background:#1e273e;color:#aeb6c6;font-size:12.5px;padding:28px 0}
   footer .shell{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-  footer a{color:var(--mint)}
+  footer a{color:var(--cyan)}
 </style></head><body>
 <div class="announce">Applicant evidence page — Nikhil Khedkar · Product Manager, Data &amp; AI</div>
 <!-- auxo-jd-2026-12-20 -->
