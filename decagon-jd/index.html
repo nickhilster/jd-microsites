@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil Khedkar — Internal Tools and Automation Engineer, Decagon</title>
+<style>
+  :root{
+    --paper:#fffaf0; --cream:#f9edce; --ink:#302923; --soft:#665950;
+    --gold:#e9b642; --gold2:#f2d480; --red:#a53e2e; --border:#d6cbb7; --white:#fffefb;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.53;-webkit-font-smoothing:antialiased}
+  a{color:var(--red)}
+  .shell{max-width:1110px;margin:0 auto;padding:0 28px}
+  .sitebar{background:var(--white);border-bottom:1px solid var(--border);padding:16px 0}
+  .sitebar .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .wordmark{font-size:17px;font-weight:850;letter-spacing:-.04em}
+  .wordmark small{display:block;font-size:11px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  .badge{font-size:11px;font-weight:700;background:#f7df9b;border-radius:99px;padding:5px 12px;letter-spacing:.04em}
+  .hero{padding:86px 0 84px;background:radial-gradient(circle at 86% 28%, #f5d36c 0, #f9eabc 26%, #fffaf0 60%)}
+  .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:var(--red);margin:0 0 18px}
+  h1{font-size:clamp(42px,6.6vw,79px);letter-spacing:-.065em;line-height:1.02;margin:0 0 22px;max-width:15ch}
+  .lead{font-size:clamp(17px,2.2vw,22px);max-width:58ch;margin:0;color:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+  .chip{font-size:12.5px;font-weight:650;border:1px solid var(--ink);border-radius:99px;padding:6px 14px;background:transparent}
+  .chip.solid{background:var(--ink);color:#fff7e6;border-color:var(--ink)}
+  section{padding:70px 0;border-bottom:1px solid var(--border)}
+  .kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);font-weight:800;margin:0 0 10px}
+  h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.048em;line-height:1.08;margin:0 0 14px;max-width:24ch}
+  .deck{font-size:18px;color:var(--soft);max-width:62ch;margin:0 0 34px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+  .card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:27px;min-height:220px}
+  .card .num{font-size:12px;font-weight:850;color:var(--red);display:block;margin-bottom:10px}
+  .card .tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);border:1px solid var(--border);border-radius:99px;padding:3px 10px;margin-bottom:12px}
+  .card h3{font-size:23px;letter-spacing:-.03em;margin:0 0 8px;line-height:1.15}
+  .card p{margin:0;color:var(--soft);font-size:15.5px}
+  .card a{display:inline-block;margin-top:12px;font-weight:700;font-size:14.5px;text-decoration:none;border-bottom:1px solid var(--gold)}
+  .method{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--white)}
+  .method div{flex:1 1 150px;padding:20px 22px;border-right:1px solid var(--border)}
+  .method div:last-child{border-right:none}
+  .method .step{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}
+  .method .what{font-weight:700;font-size:16px}
+  .callout{background:var(--cream);border-left:4px solid var(--red);padding:23px;font-size:17px;margin-top:15px}
+  .callout p{margin:0}
+  .plan{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .week-row{display:flex;gap:18px;padding:16px 0;border-top:1px solid var(--border)}
+  .week-row .when{flex:0 0 85px;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red);padding-top:3px}
+  .week-row p{margin:0;color:var(--soft);font-size:15.5px}
+  .week-row strong{color:var(--ink)}
+  @media (max-width:760px){.plan{grid-template-columns:1fr}}
+  .cta{background:var(--ink);color:#fff7e6;padding:64px 0}
+  .cta h2{color:#fff7e6}
+  .cta p{color:#e8dcc4;max-width:58ch;font-size:17px}
+  .cta a.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:750;text-decoration:none;padding:13px 26px;border-radius:7px;margin-top:12px}
+  footer{background:#211b17;color:#cabba7;font-size:12.5px;padding:26px 0}
+  footer .shell{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  footer a{color:var(--gold2)}
+</style></head><body>
+<!-- decagon-jd-2026-12-20 -->
+<header class="sitebar"><div class="shell"><div class="wordmark">NK / Nikhil Khedkar<small>Applicant evidence · Internal Tools and Automation Engineer, Decagon</small></div><span class="badge">INTERNAL SYSTEMS · MCP TOOLING · SHIPPED</span></div></header>
+
+<div class="hero"><div class="shell"><p class="eyebrow">AI Acceleration · Finance Org</p><h1>Manual processes are problems to engineer away.</h1><p class="lead">I run a company on internal systems I built myself — custom MCP servers, agent tooling with human-approval gates, trackers that replaced a hosted issue tracker, an operations pipeline that ends in a logged receipt. The systems below are live. Open them, run them, challenge them.</p><div class="chips"><span class="chip solid">Founder / operator</span><span class="chip">Custom MCP servers</span><span class="chip">Build vs buy vs hybrid judgment</span><span class="chip">Agentic vs deterministic</span><span class="chip">Adoption is the metric</span></div></div></div>
+
+<section><div class="shell"><p class="kicker">Principles</p><h2>Own what you build. Keep owning it.</h2><p class="deck">Three rules govern the internal tooling I ship — learned running my own company's operations, inside a regulated enterprise, and on a retail floor.</p><div class="grid">
+<div class="card"><span class="num">01</span><h3>Start from the work as it runs.</h3><p>Sit with the people inside the process — the close cycle, the repair queue, the spreadsheet everyone trusts and nobody should. The automation target is the work as it actually happens, not as the org chart describes it.</p></div>
+<div class="card"><span class="num">02</span><h3>Match the mechanism to the problem.</h3><p>Custom build, AI vendor, or hybrid; agentic where judgment is the work, deterministic pipelines where it is not. The wrong mechanism, beautifully built, is still the wrong mechanism.</p></div>
+<div class="card"><span class="num">03</span><h3>Measure, gate, receipt.</h3><p>Time saved, cost reduced, errors eliminated — baselined before the build. Human approval gates on irreversible actions. A logged receipt for every consequential step, so the system can be audited, not just admired.</p></div></div></div></section>
+
+<section><div class="shell"><p class="kicker">Selected evidence</p><h2>Internal systems, live and inspectable.</h2><p class="deck">Each system is a complete loop: a manual process, a built replacement, and an owner who still maintains it. Status labels are the systems' own.</p><div class="grid">
+<div class="card"><span class="tag">Public, MIT</span><h3>DyKnow</h3><p>Knowledge maintenance against live sources: drift detection, drafted updates, human review, audit log. Ships as a CLI, a custom MCP server with 10 tools, and a VS Code extension; 245 automated tests, CI on three operating systems.</p><a href="https://github.com/nickhilster/DyKnow">github.com/nickhilster/DyKnow</a></div>
+<div class="card"><span class="tag">Agent-facing tooling</span><h3>Custom MCP servers</h3><p>Built, not just used: CodeBuddy coordinates multiple coding agents on a shared codebase; BOSS gates AI writes to repositories behind human approval; a Plex bridge exposes 48 read-only tools over a live server, GET-only by design and bearer-gated.</p></div>
+<div class="card"><span class="tag">In production</span><h3>LTB Buddy</h3><p>Legal-information product whose admin layer is governed internal tooling: configuration history, prompt editor with diffs and version history, change proposals, knowledge and ingest administration, retrieval audit, white-label tenants. Golden, frozen and sealed blind evaluation sets; fail-closed release gate.</p><a href="https://youtu.be/8xOBq0e6YRY">Demo: youtu.be/8xOBq0e6YRY</a></div>
+<div class="card"><span class="tag">Operations automation</span><h3>The delegated pipeline</h3><p>A full business operation run as a system: intake, discrepancy audits, tailored evidence packages, submissions, logged receipts — with a human accountable at every irreversible step, including a by-design refusal where a published policy prohibited bot-generated applications. 100+ packages produced and logged.</p></div>
+<div class="card"><span class="tag">Live — Microsoft Store</span><h3>CodexSidecar</h3><p>Desktop console that puts a human in command of a coding agent: scoped sessions, review of agent output before it lands. Designed, built through agent-directed development, and shipped through the Microsoft Store.</p></div>
+<div class="card"><span class="tag">Live</span><h3>MDownManager</h3><p>Local-first markdown knowledge layer with recursive indexing, semantic search and a localhost API serving human and agent workflows — internal knowledge infrastructure without forced cloud storage.</p><a href="https://mdownmanager.com">mdownmanager.com</a></div>
+<div class="card"><span class="tag">Live</span><h3>RyFine</h3><p>Prompt-refinement product with privacy-first options — rough intent in, structured, provider-ready instructions out. User-owned keys, Browser AI, Ollama.</p><a href="https://youtu.be/1i-Uy-oPmP8">Demo: youtu.be/1i-Uy-oPmP8</a></div>
+<div class="card"><span class="tag">Prototype</span><h3>RBH Marketer Agent</h3><p>Campaign drafting for regulated work; drafts require human compliance review — bounded assistance and review routing where a fluent answer is not enough.</p><a href="https://youtu.be/oDcXn4t1ZMA">Demo: youtu.be/oDcXn4t1ZMA</a></div></div>
+<div class="callout"><p>Before TeamBotics: embedded at <strong>Rothmans, Benson and Hedges</strong> advancing internal platforms across Digital, Commercial, Enablement and IT — Microsoft 365 Copilot prototypes, prompt libraries, agent workflows, and the RBH Connect platform designed for self-service adoption; at <strong>Best Buy Canada</strong>, service and CRM workflows redesigned — Geek Squad repair turnaround from five business days to under 48 hours, NPS led every month for sixteen straight months; and at <strong>Legend3D</strong>, production tracking systems built and maintained for multi-department film pipelines.</p></div></div></section>
+
+<section><div class="shell"><p class="kicker">Method</p><h2>How an automation engagement runs.</h2><div class="method">
+<div><span class="step">Step 1</span><span class="what">Sit in the cycle</span><p style="margin:6px 0 0;color:var(--soft);font-size:14.5px">The close, the queue, the spreadsheet — observed where it happens.</p></div>
+<div><span class="step">Step 2</span><span class="what">Baseline</span><p style="margin:6px 0 0;color:var(--soft);font-size:14.5px">Hours, error points, hand-offs — measured before anything is built.</p></div>
+<div><span class="step">Step 3</span><span class="what">Choose the mechanism</span><p style="margin:6px 0 0;color:var(--soft);font-size:14.5px">Custom build, AI vendor, or hybrid; agentic or deterministic — decided per process, on the record.</p></div>
+<div><span class="step">Step 4</span><span class="what">Build &amp; gate</span><p style="margin:6px 0 0;color:var(--soft);font-size:14.5px">Evaluation checks before the demo; human approval where actions are irreversible.</p></div>
+<div><span class="step">Step 5</span><span class="what">Enable &amp; measure</span><p style="margin:6px 0 0;color:var(--soft);font-size:14.5px">Power users first; time saved, cost reduced, errors eliminated reported back.</p></div></div></div></section>
+
+<section><div class="shell"><p class="kicker">First 90 days</p><h2>One close cycle, engineered.</h2><div class="plan"><div>
+<div class="week-row"><span class="when">Days 1–30</span><p><strong>Sit through the close.</strong> Join Finance and Accounting for a full cycle; inventory every manual step and every load-bearing spreadsheet; baseline the hours and the error points with the people who own them.</p></div>
+<div class="week-row"><span class="when">Days 31–60</span><p><strong>Automate the worst piece first.</strong> Take the most painful deterministic work — reconciliation is usually where trust is won — and ship it with its checks built in. In parallel, ship one MCP server the whole company can feel.</p></div>
+<div class="week-row"><span class="when">Days 61–90</span><p><strong>Turn users into the engine.</strong> Put the tooling in power users' hands, publish the impact numbers from the first automated cycle, and let those numbers choose the next build — billing, collections, or the next function's close.</p></div>
+</div><div class="callout" style="margin-top:0"><p>“I'd rather you ask your agent to challenge my work than ask a job title to stand in for my ability.” Everything on this page is inspectable — that is the application.</p></div></div></div></section>
+
+<div class="cta"><div class="shell"><h2>Have your agent evaluate me.</h2><p>Give it the role requirements and this evidence. Ask it to find both fit and flaws. I would welcome a conversation about what your review finds.</p><a class="btn" href="https://www.nikdesign.ca">nikdesign.ca — full portfolio</a></div></div>
+
+<footer><div class="shell"><span>Nikhil Khedkar · Toronto · nikhil.d.khedkar@gmail.com · decagon-jd-2026-12-20</span><span><a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a> · <a href="https://github.com/nickhilster">GitHub</a> · <a href="https://www.teambotics.app">TeamBotics</a></span></div><div class="shell" style="margin-top:10px"><span>This applicant evidence page was created using AI under Nikhil Khedkar's direction. It is Nikhil's own page, not an employer page.</span></div></footer>
+</body></html>
