@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequence by value. Measure what arrived. — Nikhil Khedkar</title>
+<!-- bmo-ai-strategy-jd-2026-12-20 -->
+<style>
+:root{--paper:#fffaf0;--cream:#f9edce;--ink:#302923;--soft:#665950;--gold:#e9b642;--gold2:#f2d480;--red:#a53e2e;--border:#d6cbb7;--white:#fffefb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Georgia,'Times New Roman',serif}
+a{color:var(--red)}
+.sitebar{background:var(--ink);color:var(--cream);padding:10px 20px;font:600 12px/1.4 -apple-system,'Segoe UI',sans-serif;letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sitebar a{color:var(--gold2);text-decoration:none}
+.hero{background:radial-gradient(720px 340px at 18% 0%,var(--gold2),transparent 65%),linear-gradient(180deg,var(--cream),var(--paper));padding:56px 20px 40px;border-bottom:1px solid var(--border)}
+.wrap{max-width:960px;margin:0 auto}
+.eyebrow{font:700 12px/1.4 -apple-system,'Segoe UI',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.08;margin:0 0 18px;font-weight:700}
+.lede{font-size:clamp(17px,2.4vw,21px);color:var(--soft);max-width:46em;margin:0}
+.chips{margin:22px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:600 12px/1 -apple-system,'Segoe UI',sans-serif;letter-spacing:.06em;background:var(--white);border:1px solid var(--border);border-radius:999px;padding:8px 13px;color:var(--ink)}
+main{padding:34px 20px 10px}
+h2{font-size:26px;margin:34px 0 6px}
+.sub{color:var(--soft);margin:0 0 18px;max-width:44em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:20px}
+.card .num{font:700 12px/1 -apple-system,'Segoe UI',sans-serif;letter-spacing:.16em;color:var(--gold);margin:0 0 10px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font:700 10.5px/1 -apple-system,'Segoe UI',sans-serif;letter-spacing:.12em;color:var(--red);border:1px solid var(--red);border-radius:999px;padding:4px 8px;margin:0 0 10px;text-transform:uppercase}
+.card .links{margin-top:12px;font:600 13px/1.5 -apple-system,'Segoe UI',sans-serif}
+.method{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.method div{flex:1 1 150px;background:var(--white);padding:16px;border-right:1px solid var(--border)}
+.method div:last-child{border-right:0}
+.method b{display:block;font:700 12px/1.3 -apple-system,'Segoe UI',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.method span{color:var(--soft);font-size:14.5px}
+.callout{background:var(--cream);border:1px solid var(--border);border-radius:14px;padding:22px;margin:26px 0}
+.callout h3{margin:0 0 8px;font-size:19px}
+.callout p{margin:0;color:var(--soft)}
+.plan{border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.plan .row{display:flex;gap:16px;background:var(--white);padding:15px 18px;border-bottom:1px solid var(--border)}
+.plan .row:last-child{border-bottom:0}
+.plan .when{flex:0 0 108px;font:700 12px/1.5 -apple-system,'Segoe UI',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.plan .what{color:var(--soft)}
+.plan .what b{color:var(--ink)}
+.cta{background:var(--ink);color:var(--cream);border-radius:16px;padding:30px 24px;margin:36px 0 10px}
+.cta h2{color:var(--white);margin:0 0 8px}
+.cta p{margin:0 0 14px;color:var(--cream)}
+.cta a{display:inline-block;background:var(--gold);color:var(--ink);font:700 14px/1 -apple-system,'Segoe UI',sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none;margin-right:10px}
+footer{padding:26px 20px 40px;color:var(--soft);font-size:13.5px}
+footer .wrap{border-top:1px solid var(--border);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="sitebar"><span>Nikhil Khedkar · TeamBotics</span><span><a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a> · <a href="https://github.com/nickhilster">GitHub</a> · <a href="https://www.teambotics.app/">teambotics.app</a></span></div>
+
+<header class="hero"><div class="wrap">
+<p class="eyebrow">For the Manager — AI Strategy &amp; Product Management role, BMO InvestorLine</p>
+<h1>The scarce resource is not AI ideas. It is the discipline that sequences them — and proves the value after launch.</h1>
+<p class="lede">Every business line has more AI use cases than it can fund. The work that decides whether AI pays is portfolio work: a backlog sequenced by client and business value, feasibility, risk, and dependencies; quantitative business cases behind the funding decisions; pilots that earn scale through explicit go/no-go criteria; and measurement after launch that reports realized value against the case that was approved. That is the work this page documents — in production, with receipts.</p>
+<div class="chips"><span class="chip">AI strategy &amp; roadmapping</span><span class="chip">Portfolio sequencing</span><span class="chip">Business cases &amp; value realization</span><span class="chip">Evaluation-gated delivery</span><span class="chip">Toronto, Canada</span></div>
+</div></header>
+
+<main><div class="wrap">
+
+<h2>Three working principles</h2>
+<p class="sub">How I run an AI portfolio — each one shipped, not theorized.</p>
+<div class="cards">
+  <div class="card"><p class="num">01</p><h3>Sequence by value, not by novelty</h3><p>A portfolio backlog is a decision instrument, not a wish list. Every use case in my own portfolio is ordered by client and business value first, then strategic alignment, feasibility, risk, and dependencies — and the ordering logic is written down where leadership can argue with it. At Rothmans, Benson and Hedges, that logic became a 90-day roadmap sequencing immersion, prototype activation, then enablement and scaling.</p></div>
+  <div class="card"><p class="num">02</p><h3>A business case is a promise — measure whether it was kept</h3><p>The case that wins funding defines the KPIs the launch will be graded on, before launch. LTB Buddy's value case is public arithmetic: $50 for filing preparation against published paralegal rates of $150 to $350 an hour. At Best Buy Canada, results were published monthly — NPS led every month from November 2022 through February 2024, and repair turnaround fell from roughly five business days to under 48 hours. Report against the promise whether the number flatters or not.</p></div>
+  <div class="card"><p class="num">03</p><h3>Pilots earn scale</h3><p>Nothing scales on enthusiasm. Prototypes and pilots run behind explicit go/no-go criteria — quality, safety, usability, and value validated before wider release. LTB Buddy ships only through golden evaluation sets, frozen test sets and sealed blind test sets behind a fail-closed gate; the RBH Marketer Agent's drafts require human compliance review, the approval gate placed where the risk actually sits.</p></div>
+</div>
+
+<h2>Evidence</h2>
+<p class="sub">Working systems, with demos. Every claim below resolves to something you can open.</p>
+<div class="cards">
+  <div class="card"><span class="tag">In production</span><h3>LTB Buddy</h3><p>An agentic product running live in a regulated domain — grounded Ontario tenancy information, where a wrong answer can cost someone their home. Funded on a checkable value case ($50 filing preparation against published paralegal rates of $150–$350 an hour) and shipped only through evaluation gates: golden, frozen and sealed blind test sets behind a fail-closed release gate.</p><p class="links"><a href="https://ltbbuddy.ca">ltbbuddy.ca</a> · <a href="https://youtu.be/8xOBq0e6YRY">Tenant tour (video)</a> · <a href="https://youtu.be/3TcT-xHMo40">Clinic review (video)</a></p></div>
+  <div class="card"><span class="tag">Public · MIT</span><h3>Claim Checker</h3><p>Verification where every claim is atomic, hyperlinked to a primary source, and independence-grouped — and anything that cannot be sourced is not published. Cite or abstain, with a right of reply and a published corrections protocol. The evidence standard behind my business cases: a claim is only as good as the source it resolves to.</p><p class="links"><a href="https://verify.teambotics.app">verify.teambotics.app</a> · <a href="https://github.com/nickhilster/claim-checker">Source</a></p></div>
+  <div class="card"><span class="tag">Public · MIT</span><h3>DyKnow</h3><p>Knowledge governance for agent teams: watches approved sources, detects when shared knowledge goes stale, drafts the update and routes it through human review with an audit log. CLI, MCP server with 10 tools, VS Code extension; 245 automated tests, CI on Linux, macOS and Windows. Portfolio hygiene as a system — what is current, what is stale, who approved the change.</p><p class="links"><a href="https://github.com/nickhilster/DyKnow">github.com/nickhilster/DyKnow</a></p></div>
+  <div class="card"><span class="tag">Live</span><h3>RyFine</h3><p>A prompt-refinement product that turns rough intent into structured, provider-ready instructions, with inspectable prompt assembly, A/B model comparison and token-budget visibility built in. Vendor and model evaluation as a standing practice — platforms chosen on evidence, and re-checked as the market moves.</p><p class="links"><a href="https://www.ryfine.app/">ryfine.app</a> · <a href="https://youtu.be/1i-Uy-oPmP8">Demo (video)</a></p></div>
+  <div class="card"><span class="tag">Early access</span><h3>RedactorBuddy</h3><p>A local desktop tool for stripping personally identifiable information from financial documents before outside AI is used on the numbers. Privacy treated as a product requirement, not a policy paragraph — the control sits in the workflow, on the user's own machine.</p><p class="links"><a href="https://redactorbuddy.com">redactorbuddy.com</a></p></div>
+  <div class="card"><span class="tag">Prototype</span><h3>RBH Marketer Agent</h3><p>A campaign-drafting prototype built inside a regulated enterprise's constraints; drafts require human compliance review — the approval gate placed where the risk actually sits. Part of a team-wide AI adoption program: prototypes, prompt libraries and a roadmap that moved colleagues from watching AI to working with it.</p><p class="links"><a href="https://youtu.be/oDcXn4t1ZMA">Demo (video)</a></p></div>
+</div>
+
+<div class="callout"><h3>The regulated rooms</h3><p>At Rothmans, Benson and Hedges (a Philip Morris International affiliate), I led platform advancement and enablement in a regulated enterprise: three teams of two — retail store software, marketing online, and analytics — and three AI initiatives reporting to the Director of REEV, including Microsoft 365 Copilot prototypes (Onboarder, TravelBuddy), prompt libraries, and the 90-day roadmap, delivered through legal and compliance review. At Best Buy Canada I led two teams totalling 18 people; the operation led company NPS rankings every month from November 2022 through February 2024, and a service redesign I led cut repair turnaround from roughly five business days to under 48 hours, with performance conversations reframed on Power BI dashboards.</p></div>
+
+<h2>The method</h2>
+<p class="sub">The loop every initiative in my portfolio runs on — and the loop an AI strategy function exists to enforce.</p>
+<div class="method">
+  <div><b>Discover</b><span>Client, employee, market and competitive insight converted into defined problems before solutions are debated.</span></div>
+  <div><b>Prioritize</b><span>Sequence the backlog by value, alignment, feasibility, risk and dependencies — logic leadership can inspect.</span></div>
+  <div><b>Prove</b><span>Prototype and pilot behind explicit go/no-go criteria: quality, safety, usability, value.</span></div>
+  <div><b>Launch</b><span>Readiness, onboarding and adoption planned as part of the product, not after it.</span></div>
+  <div><b>Measure value</b><span>Outcomes and realized value reported against the business case, on a cadence — then the backlog re-sequences.</span></div>
+</div>
+
+<h2>First 90 days at InvestorLine</h2>
+<p class="sub">How I would start — the discipline is proven; the portfolio is InvestorLine's to shape with me.</p>
+<div class="plan">
+  <div class="row"><div class="when">Weeks 1–3</div><div class="what"><b>Map the opportunity list and baseline the outcomes.</b> Inventory the AI use cases already in flight or proposed across InvestorLine, and baseline the measures each will be graded on — client outcomes, adoption, cost, and cycle time — before any new commitments are made.</div></div>
+  <div class="row"><div class="when">Weeks 3–6</div><div class="what"><b>Put the portfolio backlog in front of leadership.</b> Sequence the use cases by client and business value, strategic alignment, feasibility, risk, and dependencies, with quantitative business cases and a funding recommendation attached — the sequencing logic explicit enough to argue with.</div></div>
+  <div class="row"><div class="when">Weeks 6–9</div><div class="what"><b>Take the top of the backlog to pilot.</b> Support prototypes and pilots for the highest-value use cases behind agreed go/no-go criteria, working with business, technology, and governance partners so quality, safety, usability, and value are validated before scale.</div></div>
+  <div class="row"><div class="when">Weeks 9–12</div><div class="what"><b>Install the value-realization cadence.</b> Post-launch feedback and outcome reporting against each business case, on a rhythm leadership can plan around — and the first re-sequencing of the backlog based on what the evidence says.</div></div>
+</div>
+
+<div class="cta"><h2>The receipts are public. The discipline is the product.</h2><p>Everything on this page is a working system you can open, run, or watch. If sequencing an AI portfolio by value — and proving the value after launch — is the job, I have been doing that job. I would welcome the chance to walk through it.</p><a href="https://www.linkedin.com/in/nikhil-khedkar">Connect on LinkedIn</a><a href="https://github.com/nickhilster">GitHub</a></div>
+
+</div></main>
+
+<footer><div class="wrap">
+<p>Nikhil Khedkar · Founder, TeamBotics Inc. · Toronto, Ontario · nikhil.d.khedkar@gmail.com · Prepared for the Manager — AI Strategy &amp; Product Management role at BMO (Req R260027043). This page presents the applicant's own work and links; it is not affiliated with or endorsed by BMO.</p>
+<p>AI disclosure: this page and the accompanying application materials were prepared with AI assistance, directed and reviewed by Nikhil Khedkar. The work described is his.</p>
+</div></footer>
+</body>
+</html>
