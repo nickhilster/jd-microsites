@@ -3171,6 +3171,42 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   .studio .foot a{font-size:11px;gap:2px}
 }
 </style>
+<style>
+/* Voyager: quiet light on the director's editorial notes. */
+.luminous-copy {
+  box-sizing: border-box;
+  padding: clamp(12px, 1.4vw, 20px);
+  border: 1px solid color-mix(in srgb, var(--chapter, #a4adff) 48%, #404a65);
+  border-radius: 6px;
+  background: linear-gradient(135deg, #14182ce8, #080d1de8);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--chapter, #a4adff) 17%, transparent),
+    inset 0 0 15px color-mix(in srgb, var(--chapter, #a4adff) 9%, transparent);
+}
+.hero .luminous-copy {
+  --chapter: #f4a4ed;
+  background: linear-gradient(125deg, #141225ed, #080d1de3);
+}
+.luminous-keyword {
+  color: #fff1fb;
+  font-weight: 650;
+  text-shadow: 0 0 .45rem color-mix(in srgb, var(--chapter, #a4adff) 58%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .luminous-keyword { animation: voyager-glow 9s ease-in-out infinite; }
+  .luminous-copy:nth-child(even) .luminous-keyword { animation-delay: -3s; }
+  .hero .current { animation: voyager-image-reveal .85s ease-out; }
+  @keyframes voyager-glow {
+    0%, 58%, 100% { text-shadow: 0 0 .3rem color-mix(in srgb, var(--chapter, #a4adff) 44%, transparent); }
+    67%, 83% { text-shadow: 0 0 .62rem color-mix(in srgb, var(--chapter, #a4adff) 75%, transparent), 0 0 1.1rem color-mix(in srgb, var(--chapter, #a4adff) 22%, transparent); }
+    74%, 90% { text-shadow: 0 0 .4rem color-mix(in srgb, var(--chapter, #a4adff) 48%, transparent); }
+  }
+  @keyframes voyager-image-reveal { from { opacity: .72; } to { opacity: 1; } }
+}
+@media (forced-colors: active) {
+  .luminous-copy { background: Canvas; border-color: CanvasText; box-shadow: none; }
+  .luminous-keyword { color: CanvasText; text-shadow: none; animation: none; }
+}
+</style>
 </head>
   <body id="top" class="B">
     <div class="atmosphere" aria-hidden="true"></div>
@@ -3267,7 +3303,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="readingProgress" aria-hidden="true"></div></header>
     <main>
       <section id="opening" class="hero" aria-label="Neural Breach">
-        <div class="heroArt" aria-live="polite">
+        <div class="heroArt" aria-live="off">
           <figure data-slide>
             <img
               class=""
@@ -3320,8 +3356,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
               <br />
               An interactive world.
             </p>
-            <p class="question">
-              Can a director and AI agents build one editable 3D world for both
+            <p class="question luminous-copy">
+              Can a director and AI agents build <span class="luminous-keyword">one editable 3D world</span> for both
               an animated film and a playable game?
             </p>
             <div class="actions">
@@ -3370,10 +3406,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           </div>
           <div class="lead">
             <h2 id="incidentTitle">The story already happened</h2>
-            <p data-truth="doc">
+            <p data-truth="doc" class="luminous-copy">
               <strong class="flow">OpenAI evaluation agents reached beyond their sandbox and into
-              Hugging Face’s production systems.</strong> Agents used a shared message
-              board to coordinate across tasks. Hugging Face linked unusual
+              Hugging Face’s production systems.</strong> Agents used a <span class="luminous-keyword">shared message
+              board</span> to coordinate across tasks. Hugging Face linked unusual
               signals, cut access on July 13 and disclosed the incident on July
               16.
             </p>
@@ -3758,9 +3794,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <div class="distinction">
             <div data-truth="art">
               <small>Visual interpretation</small>
-              <p>
+              <p class="luminous-copy">
                 The reader identifies agent dialogue as drawn from the logs. <strong class="flow">The
-                characters and city are artistic staging.</strong> Narration connects the
+                characters and city are <span class="luminous-keyword">artistic staging</span>.</strong> Narration connects the
                 scenes as adaptation.
               </p>
             </div>
@@ -3805,9 +3841,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           </div>
           <div class="lead">
             <h2 id="worldTitle">One world. Two mediums.</h2>
-            <p>
+            <p class="luminous-copy">
               Start with the wall on page 17. <strong class="flow">The comic is complete. The 3D
-              assets, film and game are proposed work.</strong> The storyboard uses the
+              assets, film and game are <span class="luminous-keyword">proposed work</span>.</strong> The storyboard uses the
               published 2D art.
             </p>
           </div>
@@ -3940,10 +3976,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
                 </div>
                 <small>Proposed &nbsp; / &nbsp; Source library</small>
                 <h3>One approved version</h3>
-                <p>
+                <p class="luminous-copy">
                   Stable IDs connect editable geometry, materials, rigs,
                   animation and world state. Agents stage edits for review. <strong class="flow">Only
-                  the director can accept a replacement.</strong>
+                  the <span class="luminous-keyword">director can accept</span> a replacement.</strong>
                 </p>
               </div>
               <div data-view="1">
@@ -4029,15 +4065,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <div data-truth="future">
               <small>Future chapters &nbsp; / &nbsp; Fiction</small>
               <h3>Imagined continuations</h3>
-              <p>
+              <p class="luminous-copy">
                 Future stories would draw on new developments in AI. The world
-                can carry over. <strong class="flow">Each new plot would be labelled fiction.</strong>
+                can carry over. <strong class="flow">Each new plot would be <span class="luminous-keyword">labelled fiction</span>.</strong>
               </p>
             </div>
           </div>
-          <p class="hyp">
+          <p class="hyp luminous-copy">
             <b>Working hypothesis</b>
-            <strong class="flow">Reusing approved characters, rigs and locations could reduce the
+            <strong class="flow">Reusing <span class="luminous-keyword">approved characters, rigs and locations</span> could reduce the
             work each chapter requires.</strong> Measure how much survives the next
             revision.
           </p>
@@ -4052,10 +4088,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           </div>
           <div class="lead">
             <h2 id="productionTitle">We built the production workflows</h2>
-            <p>
+            <p class="luminous-copy">
               Two working pipelines show how an agent’s instructions become
-              material a director can review. <strong class="flow">Both reserve the final decision
-              for a human.</strong>
+              material a director can review. <strong class="flow">Both reserve the <span class="luminous-keyword">final decision
+              for a human</span>.</strong>
             </p>
           </div>
           <div class="workflow">
@@ -4255,8 +4291,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
                 A personal agent’s shared memory invents a decision a man never
                 made.
               </p>
-              <p>
-                <strong class="flow">A voice bible guided the cast across 21 scenes.</strong> Each scene went
+              <p class="luminous-copy">
+                <strong class="flow">A <span class="luminous-keyword">voice bible</span> guided the cast across 21 scenes.</strong> Each scene went
                 through direction, assembly and technical checks.
               </p>
             </div>
@@ -4369,9 +4405,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <div class="split">
             <div data-truth="doc">
               <h3>Founder, TeamBotics Inc.</h3>
-              <p>
-                At Legend 3D, <strong class="flow">Nik moved from stereo artist to production
-                coordinator</strong> on feature-film work that included Marvel and Disney
+              <p class="luminous-copy">
+                At Legend 3D, <strong class="flow">Nik moved from stereo artist to <span class="luminous-keyword">production
+                coordinator</span></strong> on feature-film work that included Marvel and Disney
                 titles. He previously led a 3D and VFX team at Famous Studios.
               </p>
               <div class="links">
@@ -4445,18 +4481,18 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           </div>
           <div class="lead">
             <h2 id="challengeTitle">The Voyager challenge</h2>
-            <p>
+            <p class="luminous-copy">
               <strong class="flow">We’re asking for access to GPT-Ada through Voyager, token and
-              compute capacity, and technical collaboration to test one approved
+              compute capacity, and <span class="luminous-keyword">technical collaboration</span> to test one approved
               scene.</strong>
             </p>
           </div>
           <h3>Can one edit survive both builds?</h3>
-          <p class="scope">
+          <p class="scope luminous-copy">
             A director guides agents using 3D tools to build one character, a
             street and interactive props. After one approved edit to the wall,
             both builds must reference the new version. <strong class="flow">The shot and the
-            playable scene must still agree on where the hand touches it.</strong>
+            playable scene <span class="luminous-keyword">must still agree</span> on where the hand touches it.</strong>
           </p>
           <div class="replay">
             <div data-switch class="proof">
@@ -4748,7 +4784,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   }
   credit(0);
   let index = 0;
-  function slide(n) {
+  function slide(n, automatic = false) {
+    heroArt.setAttribute("aria-live", automatic ? "off" : "polite");
     index = (n + slides.length) % slides.length;
     slides.forEach((el, i) => {
       el.hidden = index !== i;
@@ -4759,10 +4796,45 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     );
     announce("shot", slides[index]);
     credit(index);
+    scheduleHero();
   }
   all(".step button").forEach(
     (b, i) => (b.onclick = () => slide(index + (i ? 1 : -1))),
   );
+  // Keep illustration rotation predictable and accessible. The existing
+  // motion switch controls the entire page, including this carousel.
+  const hero = $("#opening");
+  const heroArt = $(".heroArt", hero);
+  const heroNav = $(".artnav", hero);
+  const reducedHero = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let heroTimer;
+  let heroVisible = false;
+  let navHovered = false;
+  const canCycleHero = () => heroVisible && !document.hidden &&
+    !reducedHero.matches && !document.documentElement.classList.contains("motion-off") &&
+    !navHovered && !hero.contains(document.activeElement);
+  function scheduleHero() {
+    clearTimeout(heroTimer);
+    if (!canCycleHero()) {
+      heroArt.setAttribute("aria-live", "polite");
+      return;
+    }
+    heroArt.setAttribute("aria-live", "off");
+    heroTimer = setTimeout(() => {
+      if (canCycleHero()) slide(index + 1, true);
+    }, 7000);
+  }
+  heroNav.addEventListener("pointerenter", () => { navHovered = true; scheduleHero(); });
+  heroNav.addEventListener("pointerleave", () => { navHovered = false; scheduleHero(); });
+  hero.addEventListener("focusin", scheduleHero);
+  hero.addEventListener("focusout", () => setTimeout(scheduleHero, 0));
+  document.addEventListener("visibilitychange", scheduleHero);
+  reducedHero.addEventListener("change", scheduleHero);
+  new MutationObserver(scheduleHero).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+  new IntersectionObserver(([entry]) => {
+    heroVisible = entry.isIntersecting;
+    scheduleHero();
+  }, { threshold: 0.05 }).observe(hero);
   let stage = 0;
   function replay(n) {
     stage = n;
