@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fair and auditable is not a review step. It is the architecture. — Nikhil Khedkar</title>
+<!-- owlco-jd-2026-12-22 -->
+<style>
+:root{--paper:#fffaf0;--cream:#f9edce;--ink:#302923;--soft:#665950;--gold:#e9b642;--gold2:#f2d480;--red:#a53e2e;--border:#d6cbb7;--white:#fffefb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline}
+.shell{max-width:1110px;margin:0 auto;padding:0 28px}
+.sitebar{background:var(--white);border-bottom:1px solid var(--border)}
+.sitebar .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.wordmark{font-size:17px;font-weight:850;letter-spacing:-.04em}
+.wordmark small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.sitebar nav{font-size:13px;font-weight:650}
+.sitebar nav a{color:var(--ink);margin-left:18px}
+.pill{display:inline-block;background:#f7df9b;border-radius:99px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hero{background:radial-gradient(circle at 86% 28%,#f5d36c 0,#f9eabc 26%,#fffaf0 60%);padding:86px 0 84px;border-bottom:1px solid var(--border)}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:var(--red);margin:0 0 18px}
+h1{font-size:clamp(42px,6.6vw,79px);letter-spacing:-.065em;line-height:1.02;margin:0 0 22px;font-weight:850}
+.lead{font-size:clamp(17px,2.2vw,22px);color:var(--ink);max-width:44em;margin:0 0 28px}
+.btns a{display:inline-block;padding:13px 24px;border-radius:7px;font-weight:700;font-size:15px;margin-right:12px}
+.btn-solid{background:var(--ink);color:#fff7e6}
+.btn-solid:hover{text-decoration:none;background:#211b17}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
+.btn-line:hover{text-decoration:none}
+.chips{margin-top:30px;display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--border);background:var(--white);border-radius:99px;padding:6px 14px;font-size:12.5px;font-weight:650;color:var(--soft)}
+section{padding:70px 0;border-bottom:1px solid var(--border)}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);font-weight:800;margin:0 0 10px}
+h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.048em;line-height:1.08;margin:0 0 12px;font-weight:850}
+.deck{font-size:18px;color:var(--soft);max-width:46em;margin:0 0 34px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:27px;min-height:220px}
+.card .num{font-size:12px;font-weight:850;color:var(--red);letter-spacing:.1em;margin:0 0 12px}
+.card h3{font-size:23px;letter-spacing:-.03em;margin:0 0 10px;line-height:1.15}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);border:1px solid var(--border);border-radius:99px;padding:4px 10px;margin:0 0 14px;background:var(--paper)}
+.card .links{margin-top:16px;font-size:13.5px;font-weight:700}
+.method{display:flex;flex-wrap:wrap;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--white)}
+.method div{flex:1 1 160px;padding:20px;border-right:1px solid var(--border)}
+.method div:last-child{border-right:0}
+.method b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.method span{color:var(--soft);font-size:14.5px}
+.callout{background:var(--cream);border-left:4px solid var(--red);padding:23px 26px;font-size:17px;margin:34px 0 0}
+.callout p{margin:0}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.plan .card{min-height:0}
+.plan .when{font-size:12px;font-weight:850;color:var(--red);letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
+.cta{background:var(--ink);color:#fff7e6;padding:56px 0}
+.cta h2{color:#fff7e6}
+.cta p{color:#e8dcc4;max-width:44em}
+.cta a{display:inline-block;background:var(--gold);color:var(--ink);padding:13px 24px;border-radius:7px;font-weight:800;margin-top:10px}
+.cta a:hover{text-decoration:none;background:var(--gold2)}
+footer{background:#211b17;color:#cabba7;font-size:12.5px;padding:26px 0 34px}
+footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--gold2)}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="shell">
+  <div class="wordmark">NK / Nikhil Khedkar<small>Design Strategist · Human × Machine Systems</small></div>
+  <nav><span class="pill">Application evidence</span><a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a><a href="https://github.com/nickhilster">GitHub</a><a href="https://www.teambotics.app/">TeamBotics</a></nav>
+</div></div>
+
+<header class="hero"><div class="shell">
+  <p class="eyebrow">For the Senior Product Manager posting · Teamtailor job 653696</p>
+  <h1>Fair and auditable is not a review step. It is the architecture.</h1>
+  <p class="lead">Owl's platform states its constraints plainly: evidence surfaced from large, messy data, under hard constraints of fairness, auditability and low bias, for decisions with real consequences. Those constraints are the design doctrine of the products I have already shipped — and creating a new product line on top of them, from discovery through delivery, is the standing work of my practice.</p>
+  <div class="btns"><a class="btn-solid" href="#evidence">See the evidence</a><a class="btn-line" href="#plan">First 90 days</a></div>
+  <div class="chips"><span class="chip">Toronto · Onsite</span><span class="chip">New product line</span><span class="chip">Applied AI</span><span class="chip">B2B enterprise</span><span class="chip">Evidence systems</span></div>
+</div></header>
+
+<section><div class="shell">
+  <p class="kicker">What this role actually is</p>
+  <h2>A product line built on an evidence discipline.</h2>
+  <p class="deck">Read by its responsibilities, the role is creation under constraint: own discovery through delivery across multiple workstreams, define and test novel AI, data and SaaS workflow solutions for enterprise customers, and hold a standard — fair, auditable, low bias — that most products treat as a check at the end. My record matches both halves: the evidence systems, and the launches.</p>
+  <div class="cards">
+    <div class="card"><p class="num">01</p><h3>Surface evidence. Don't assert it.</h3><p>A high-stakes product earns trust by showing its work: where each claim came from, how independent the sources are, and what could not be verified. Claim Checker is built exactly that way — atomic claims, every one hyperlinked to a primary source, anything unsourced unpublished.</p></div>
+    <div class="card"><p class="num">02</p><h3>Fairness is designed in, or it isn't there.</h3><p>Bias controls added after a model ships are decoration. In my products the constraints sit in the architecture: independence-grouped sourcing, evaluation sets sealed before a release runs, human review gates placed where the risk actually sits.</p></div>
+    <div class="card"><p class="num">03</p><h3>A new line is a discovery discipline.</h3><p>New product lines fail on unexamined assumptions, not on engineering. Mine start with primary-source research and the customer's own words, get specified tightly, and iterate against triaged feedback and measured outcomes — from first sketch to a product enterprise customers rely on.</p></div>
+  </div>
+</div></section>
+
+<section id="evidence"><div class="shell">
+  <p class="kicker">Selected evidence</p>
+  <h2>Evidence systems and product launches — live and inspectable.</h2>
+  <p class="deck">Each item below is live, public, or linked to a demo. The constraints Owl names are the constraints these products were built under.</p>
+  <div class="cards">
+    <div class="card"><span class="tag">Public · MIT</span><h3>Claim Checker</h3><p>An auditable claim-verification method: every claim atomic and hyperlinked to a primary source, sources independence-grouped so corroboration cannot be circular, cite-or-abstain as the publishing rule, with a 14-day right of reply and a published corrections protocol. Fairness and auditability as architecture, running in production.</p><p class="links"><a href="https://verify.teambotics.app">verify.teambotics.app →</a> · <a href="https://github.com/nickhilster/claim-checker">Source →</a></p></div>
+    <div class="card"><span class="tag">In production</span><h3>LTB Buddy</h3><p>Grounded legal information for Ontario tenants — a regulated, high-stakes domain serving a population that cannot afford a confident wrong answer. Ships only through golden evaluation sets, frozen test sets and sealed blind test sets behind a fail-closed release gate. Approximately 50 signups, owner-reported.</p><p class="links"><a href="https://youtu.be/8xOBq0e6YRY">Watch the tenant tour →</a> · <a href="https://youtu.be/3TcT-xHMo40">Clinic review →</a> · <a href="https://ltbbuddy.ca">ltbbuddy.ca</a></p></div>
+    <div class="card"><span class="tag">Prototype · Live demo</span><h3>ResponseBuddy</h3><p>An incident-response command centre (built internally; works with Telegram) whose interface runs on an explicit evidence taxonomy — Observed, Inferred, Unknown, Human decision — so a responder always knows what kind of statement they are looking at. Evidence from messy operational data, with its epistemic status attached.</p><p class="links"><a href="https://reliability-os-five.vercel.app/">Open the demo →</a></p></div>
+    <div class="card"><span class="tag">Live — Microsoft Store</span><h3>CodexSidecar</h3><p>A desktop console for developers who work with coding agents: scoped sessions, app-server chat, review of agent output before it lands. Designed, built through agent-directed development, packaged and shipped through the Microsoft Store — a new product carried from concept through an external platform's launch gate.</p><p class="links"><a href="https://www.teambotics.app/">teambotics.app →</a></p></div>
+    <div class="card"><span class="tag">Live</span><h3>RyFine</h3><p>Prompt refinement that turns rough intent into structured, provider-ready instructions, with inspectable prompt assembly and privacy-first options — user-owned keys, Browser AI, Ollama. A/B model comparison and token-budget visibility built in: experimentation measured inside the product from its first release.</p><p class="links"><a href="https://youtu.be/1i-Uy-oPmP8">Watch the demo →</a> · <a href="https://www.ryfine.app/">ryfine.app</a></p></div>
+    <div class="card"><span class="tag">Enterprise program</span><h3>Platform advancement &amp; enablement, RBH / PMI</h3><p>B2B enterprise delivery inside a regulated multinational: three teams of two — retail store software, marketing online, analytics — a 90-day roadmap leadership decided from, and Microsoft 365 Copilot prototypes for onboarding and travel that colleagues could run themselves, carried through legal and compliance review.</p><p class="links"><a href="https://youtu.be/oDcXn4t1ZMA">Watch the Marketer Agent demo →</a></p></div>
+    <div class="card"><span class="tag">Operating result</span><h3>Delivery on a scoreboard, Best Buy Canada</h3><p>Two teams totalling 18 people. A service-workflow redesign that cut Geek Squad repair turnaround from approximately five business days to under 48 hours, in an operation that led company NPS rankings every month from November 2022 through February 2024 — performance run on Power BI dashboards, baselines before, benefits after.</p></div>
+  </div>
+  <div class="callout"><p>“In a high-stakes product, the interface's most important job is to show what kind of statement it is making — observed, inferred, or unknown. Get that right and fairness stops being a promise and becomes a property of the system.”</p></div>
+</div></section>
+
+<section><div class="shell">
+  <p class="kicker">Method</p>
+  <h2>How a new product line gets built.</h2>
+  <p class="deck">The same five moves, whether the candidate is a claims workflow, an evidence product, or an onboarding agent.</p>
+  <div class="method">
+    <div><b>Discover</b><span>Primary-source research and the customer's own words, before opinions.</span></div>
+    <div><b>Frame</b><span>The job the product has to do, stated in the terms of the people who do it.</span></div>
+    <div><b>Specify</b><span>A tight spec for the first slice, with evaluation criteria written down.</span></div>
+    <div><b>Verify</b><span>Outcomes measured against the criteria set before the build ran.</span></div>
+    <div><b>Measure</b><span>Adoption and value tracked after launch, feeding the next iteration.</span></div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="shell">
+  <p class="kicker">First 90 days</p>
+  <h2>A beginning, in three moves.</h2>
+  <div class="plan">
+    <div class="card"><p class="when">Days 1–30 · Discovery</p><h3>Learn the workflow from the people inside it.</h3><p>Sit with the people who live inside the claims workflow and the enterprise customers who buy its outcomes. Map the jobs the new line has to do in their terms, study where the current platform's evidence discipline is strongest, and run the market and competitive scan that tells us where a new line wins.</p></div>
+    <div class="card"><p class="when">Days 31–60 · First slice</p><h3>Specify the slice where evidence is the edge.</h3><p>Choose the first slice where the fairness and auditability discipline is the differentiator rather than the overhead. Specify it tightly — workflows, data sources, evaluation criteria in writing before the first build — and get a working version in front of the people who will judge it.</p></div>
+    <div class="card"><p class="when">Days 61–90 · Measured expansion</p><h3>Let outcomes argue for the roadmap.</h3><p>Run the first measured review against the criteria set in month two, triage what the feedback actually says, and present the product line's roadmap — sequenced, owned, and argued from evidence — to the stakeholders who will fund its next stage.</p></div>
+  </div>
+</div></section>
+
+<div class="cta"><div class="shell">
+  <h2>The evidence is the application.</h2>
+  <p>Everything on this page is live, inspectable, or linked to a demo. I would welcome a substantive, evidence-based conversation about Owl's new product line — which jobs it has to do first, and what each one has to prove.</p>
+  <a href="mailto:nikhil.d.khedkar@gmail.com">nikhil.d.khedkar@gmail.com</a>
+</div></div>
+
+<footer><div class="shell">
+  <span>Nikhil Khedkar · Toronto, ON · <a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a> · <a href="https://github.com/nickhilster">GitHub</a> · <a href="https://nikdesign.ca">nikdesign.ca</a></span>
+  <span>This page and the accompanying application materials were prepared with AI assistance.</span>
+</div></footer>
+</body>
+</html>
