@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When it breaks, the response is the product. — Nikhil Khedkar</title>
+<!-- openai-jd-2026-12-22 -->
+<style>
+:root{--paper:#fffaf0;--cream:#f9edce;--ink:#302923;--soft:#665950;--gold:#e9b642;--gold2:#f2d480;--red:#a53e2e;--border:#d6cbb7;--white:#fffefb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline}
+.shell{max-width:1110px;margin:0 auto;padding:0 28px}
+.sitebar{background:var(--white);border-bottom:1px solid var(--border)}
+.sitebar .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.wordmark{font-size:17px;font-weight:850;letter-spacing:-.04em}
+.wordmark small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.sitebar nav{font-size:13px;font-weight:650}
+.sitebar nav a{color:var(--ink);margin-left:18px}
+.pill{display:inline-block;background:#f7df9b;border-radius:99px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hero{background:radial-gradient(circle at 86% 28%,#f5d36c 0,#f9eabc 26%,#fffaf0 60%);padding:86px 0 84px;border-bottom:1px solid var(--border)}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:var(--red);margin:0 0 18px}
+h1{font-size:clamp(42px,6.6vw,79px);letter-spacing:-.065em;line-height:1.02;margin:0 0 22px;font-weight:850}
+.lead{font-size:clamp(17px,2.2vw,22px);color:var(--ink);max-width:44em;margin:0 0 28px}
+.btns a{display:inline-block;padding:13px 24px;border-radius:7px;font-weight:700;font-size:15px;margin-right:12px}
+.btn-solid{background:var(--ink);color:#fff7e6}
+.btn-solid:hover{text-decoration:none;background:#211b17}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
+.btn-line:hover{text-decoration:none}
+.chips{margin-top:30px;display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--border);background:var(--white);border-radius:99px;padding:6px 14px;font-size:12.5px;font-weight:650;color:var(--soft)}
+section{padding:70px 0;border-bottom:1px solid var(--border)}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);font-weight:800;margin:0 0 10px}
+h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.048em;line-height:1.08;margin:0 0 12px;font-weight:850}
+.deck{font-size:18px;color:var(--soft);max-width:46em;margin:0 0 34px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:27px;min-height:220px}
+.card .num{font-size:12px;font-weight:850;color:var(--red);letter-spacing:.1em;margin:0 0 12px}
+.card h3{font-size:23px;letter-spacing:-.03em;margin:0 0 10px;line-height:1.15}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);border:1px solid var(--border);border-radius:99px;padding:4px 10px;margin:0 0 14px;background:var(--paper)}
+.card .links{margin-top:16px;font-size:13.5px;font-weight:700}
+.method{display:flex;flex-wrap:wrap;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--white)}
+.method div{flex:1 1 160px;padding:20px;border-right:1px solid var(--border)}
+.method div:last-child{border-right:0}
+.method b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.method span{color:var(--soft);font-size:14.5px}
+.callout{background:var(--cream);border-left:4px solid var(--red);padding:23px 26px;font-size:17px;margin:34px 0 0}
+.callout p{margin:0}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.plan .card{min-height:0}
+.plan .when{font-size:12px;font-weight:850;color:var(--red);letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
+.cta{background:var(--ink);color:#fff7e6;padding:56px 0}
+.cta h2{color:#fff7e6}
+.cta p{color:#e8dcc4;max-width:44em}
+.cta a{display:inline-block;background:var(--gold);color:var(--ink);padding:13px 24px;border-radius:7px;font-weight:800;margin-top:10px}
+.cta a:hover{text-decoration:none;background:var(--gold2)}
+footer{background:#211b17;color:#cabba7;font-size:12.5px;padding:26px 0 34px}
+footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--gold2)}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="shell">
+  <div class="wordmark">NK / Nikhil Khedkar<small>Design Strategist · Human × Machine Systems</small></div>
+  <nav><span class="pill">Application evidence</span><a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a><a href="https://github.com/nickhilster">GitHub</a><a href="https://www.teambotics.app/">TeamBotics</a></nav>
+</div></div>
+
+<header class="hero"><div class="shell">
+  <p class="eyebrow">For the AI Support Engineer posting · User Operations · Toronto</p>
+  <h1>When it breaks, the response is the product.</h1>
+  <p class="lead">Support is where my career started — a Rogers Wireless desk, then a Geek Squad bench — and it is still the work I measure everything else against. I have been the person customers are handed when the standard process has already failed. Since then I have built the systems that decide what happens next: an incident-response platform, production AI that ships through evaluation gates, and an AI assistant piloted inside a live support operation in 2024. This page is the evidence.</p>
+  <div class="btns"><a class="btn-solid" href="#evidence">See the evidence</a><a class="btn-line" href="#plan">First 90 days</a></div>
+  <div class="chips"><span class="chip">Toronto</span><span class="chip">Support engineering</span><span class="chip">Incident response</span><span class="chip">Escalation ownership</span><span class="chip">AI inside support operations</span></div>
+</div></header>
+
+<section><div class="shell">
+  <p class="kicker">What this role actually is</p>
+  <h2>The line of defense, staffed by builders.</h2>
+  <p class="deck">Read by its responsibilities, the role is end-to-end ownership of the hardest customer problems — reproducing issues, debugging logs, analysing system behaviour — plus a second job: turning what each resolution teaches into tooling and approach that scale, with automation and AI doing the repetitive work. Both halves are my record.</p>
+  <div class="cards">
+    <div class="card"><p class="num">01</p><h3>Escalation is ownership, not a handoff.</h3><p>On a Geek Squad bench and on a film-production floor alike, I was the person the problem came to when the standard process had failed — expected to diagnose the real issue, device, account, policy or expectation, and own it until the customer could see the resolution.</p></div>
+    <div class="card"><p class="num">02</p><h3>Observed, inferred, unknown.</h3><p>Every diagnosis separates what the evidence shows from what it suggests, and labels which is which. I built that discipline into ResponseBuddy's evidence timeline and Claim Checker's public method — because a confident wrong answer is worse than an honest unknown.</p></div>
+    <div class="card"><p class="num">03</p><h3>Automate the repetitive. Keep a human where the judgment is.</h3><p>In January 2024 I piloted BlueBot, a Custom GPT assistant, inside a live Best Buy support operation — answering the repetitive, looking up the policy, escalating the rest to a person. That is the pattern I still build: agents where they help, humans where it matters.</p></div>
+  </div>
+</div></section>
+
+<section id="evidence"><div class="shell">
+  <p class="kicker">Selected evidence</p>
+  <h2>A support record first. Then the systems it produced.</h2>
+  <p class="deck">Each item below is live or inspectable. Demos are linked; the numbers are the ones the work was graded on.</p>
+  <div class="cards">
+    <div class="card"><span class="tag">Operating result</span><h3>Frontline support leadership, Best Buy Canada</h3><p>Two teams totalling 18 people — a computing sales team of 12 and a Geek Squad team of 6. A service redesign that cut Geek Squad repair turnaround from approximately five business days to under 48 hours, in an operation that led company NPS rankings every month from November 2022 through February 2024. In January 2024, BlueBot — a Custom GPT for onboarding and policy support — piloted at Sherway Gardens: AI working inside a live support operation.</p></div>
+    <div class="card"><span class="tag">Built in-house · Live demo</span><h3>ResponseBuddy — Reliability OS</h3><p>An incident-response command system built internally at TeamBotics: incidents, services, on-call and retrospectives organised around an explicit evidence taxonomy — every timeline item labelled observed, inferred or unknown, hypotheses ranked by confidence — with incident notifications delivered to Telegram. The responder's experience, designed.</p><p class="links"><a href="https://reliability-os-five.vercel.app">Open the demo →</a></p></div>
+    <div class="card"><span class="tag">In production</span><h3>LTB Buddy</h3><p>Grounded legal information for Ontario tenants, running live in a regulated domain where a confident wrong answer costs someone their home. It ships only through golden evaluation sets, frozen test sets and sealed blind test sets behind a fail-closed release gate — production support discipline, applied to every release.</p><p class="links"><a href="https://youtu.be/8xOBq0e6YRY">Watch the tenant tour →</a> · <a href="https://youtu.be/3TcT-xHMo40">Clinic review →</a> · <a href="https://ltbbuddy.ca">ltbbuddy.ca</a></p></div>
+    <div class="card"><span class="tag">Live · Microsoft Store</span><h3>CodexSidecar</h3><p>A desktop console for developers who work with coding agents — scoped session organisation, app-server chat, review of agent output before it lands. Designed and built through agent-directed development, packaged and shipped through the Microsoft Store: real consumer software, real users, a real release pipeline.</p><p class="links"><a href="https://github.com/nickhilster/codexsidecar-releases">Releases →</a></p></div>
+    <div class="card"><span class="tag">Public · MIT</span><h3>DyKnow</h3><p>Knowledge governance for agent teams: watches approved sources, detects when a change makes shared knowledge stale, drafts the update and routes it through human review — with a decision log and a full audit trail. CLI, MCP server with 10 tools, VS Code extension; 245 tests, CI on three operating systems. When the workflow is broken, build the tool that fixes it.</p><p class="links"><a href="https://github.com/nickhilster/DyKnow">View the project →</a></p></div>
+    <div class="card"><span class="tag">Live</span><h3>RyFine</h3><p>Prompt refinement that turns rough intent into structured, provider-ready instructions, with inspectable prompt assembly, A/B model comparison, token-budget visibility and privacy-first options — user-owned keys, Browser AI, Ollama. Deep, daily fluency with the model ecosystem, as a builder and a user.</p><p class="links"><a href="https://youtu.be/1i-Uy-oPmP8">Watch the demo →</a> · <a href="https://www.ryfine.app/">ryfine.app</a></p></div>
+  </div>
+  <div class="callout"><p>“The ticket is never the problem. The ticket is where the problem becomes visible — the work is finding the real one, fixing it, and making sure the next customer never meets it.”</p></div>
+</div></section>
+
+<section><div class="shell">
+  <p class="kicker">Method</p>
+  <h2>How an escalation runs.</h2>
+  <p class="deck">The same five moves, whether the issue is an API failure at enterprise scale or a repair that has already failed twice.</p>
+  <div class="method">
+    <div><b>Reproduce</b><span>The failure, seen with my own eyes — not the report of it.</span></div>
+    <div><b>Diagnose</b><span>Logs and system behaviour, observed separated from inferred.</span></div>
+    <div><b>Resolve</b><span>Owned end to end, communicated plainly while the clock runs.</span></div>
+    <div><b>Write it up</b><span>The resolution recorded as evidence the next responder can use.</span></div>
+    <div><b>Automate it away</b><span>The recurring pattern becomes tooling, so the queue actually changes.</span></div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="shell">
+  <p class="kicker">First 90 days</p>
+  <h2>A beginning, in three moves.</h2>
+  <div class="plan">
+    <div class="card"><p class="when">Days 1–30 · The hardest queue first</p><h3>Earn the escalation point.</h3><p>Take the most complex, ambiguous customer issues first and work them in the open — tickets and live calls, end-to-end ownership, every resolution written up as evidence with observed separated from inferred. Learn the platform the way customers break it.</p></div>
+    <div class="card"><p class="when">Days 31–60 · Patterns into tooling</p><h3>Build what the patterns name.</h3><p>Where resolutions repeat, build the internal tooling and AI-powered workflows that remove the repetition — scripting and agent workflows against written acceptance criteria, human review kept where the judgment is, measured against the queue it was meant to change.</p></div>
+    <div class="card"><p class="when">Days 61–90 · Scale the approach</p><h3>Turn resolutions into the playbook.</h3><p>With Product and Go-To-Market, turn the first months of resolutions into the scaled approach: the runbooks, the tooling roadmap, and the prevention work that stops recurring issues reaching customers at all.</p></div>
+  </div>
+</div></section>
+
+<div class="cta"><div class="shell">
+  <h2>The evidence is the application.</h2>
+  <p>Everything on this page is live, inspectable, or linked to a demo. I would welcome a substantive, evidence-based conversation about User Operations — the hardest problems your customers are hitting, and what the resolutions are teaching.</p>
+  <a href="mailto:nikhil.d.khedkar@gmail.com">nikhil.d.khedkar@gmail.com</a>
+</div></div>
+
+<footer><div class="shell">
+  <span>Nikhil Khedkar · Toronto, ON · <a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a> · <a href="https://github.com/nickhilster">GitHub</a> · <a href="https://nikdesign.ca">nikdesign.ca</a></span>
+  <span>This page and the accompanying application materials were prepared with AI assistance.</span>
+</div></footer>
+</body>
+</html>
