@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A proof of concept earns the right to scale — or it doesn't. — Nikhil Khedkar</title>
+<!-- marsh-jd-2026-12-22 -->
+<style>
+:root{--paper:#fffaf0;--cream:#f9edce;--ink:#302923;--soft:#665950;--gold:#e9b642;--gold2:#f2d480;--red:#a53e2e;--border:#d6cbb7;--white:#fffefb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline}
+.shell{max-width:1110px;margin:0 auto;padding:0 28px}
+.sitebar{background:var(--white);border-bottom:1px solid var(--border)}
+.sitebar .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.wordmark{font-size:17px;font-weight:850;letter-spacing:-.04em}
+.wordmark small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.sitebar nav{font-size:13px;font-weight:650}
+.sitebar nav a{color:var(--ink);margin-left:18px}
+.pill{display:inline-block;background:#f7df9b;border-radius:99px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hero{background:radial-gradient(circle at 86% 28%,#f5d36c 0,#f9eabc 26%,#fffaf0 60%);padding:86px 0 84px;border-bottom:1px solid var(--border)}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:var(--red);margin:0 0 18px}
+h1{font-size:clamp(42px,6.6vw,79px);letter-spacing:-.065em;line-height:1.02;margin:0 0 22px;font-weight:850}
+.lead{font-size:clamp(17px,2.2vw,22px);color:var(--ink);max-width:44em;margin:0 0 28px}
+.btns a{display:inline-block;padding:13px 24px;border-radius:7px;font-weight:700;font-size:15px;margin-right:12px}
+.btn-solid{background:var(--ink);color:#fff7e6}
+.btn-solid:hover{text-decoration:none;background:#211b17}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
+.btn-line:hover{text-decoration:none}
+.chips{margin-top:30px;display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--border);background:var(--white);border-radius:99px;padding:6px 14px;font-size:12.5px;font-weight:650;color:var(--soft)}
+section{padding:70px 0;border-bottom:1px solid var(--border)}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);font-weight:800;margin:0 0 10px}
+h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.048em;line-height:1.08;margin:0 0 12px;font-weight:850}
+.deck{font-size:18px;color:var(--soft);max-width:46em;margin:0 0 34px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:27px;min-height:220px}
+.card .num{font-size:12px;font-weight:850;color:var(--red);letter-spacing:.1em;margin:0 0 12px}
+.card h3{font-size:23px;letter-spacing:-.03em;margin:0 0 10px;line-height:1.15}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);border:1px solid var(--border);border-radius:99px;padding:4px 10px;margin:0 0 14px;background:var(--paper)}
+.card .links{margin-top:16px;font-size:13.5px;font-weight:700}
+.method{display:flex;flex-wrap:wrap;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--white)}
+.method div{flex:1 1 160px;padding:20px;border-right:1px solid var(--border)}
+.method div:last-child{border-right:0}
+.method b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.method span{color:var(--soft);font-size:14.5px}
+.callout{background:var(--cream);border-left:4px solid var(--red);padding:23px 26px;font-size:17px;margin:34px 0 0}
+.callout p{margin:0}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.plan .card{min-height:0}
+.plan .when{font-size:12px;font-weight:850;color:var(--red);letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
+.cta{background:var(--ink);color:#fff7e6;padding:56px 0}
+.cta h2{color:#fff7e6}
+.cta p{color:#e8dcc4;max-width:44em}
+.cta a{display:inline-block;background:var(--gold);color:var(--ink);padding:13px 24px;border-radius:7px;font-weight:800;margin-top:10px}
+.cta a:hover{text-decoration:none;background:var(--gold2)}
+footer{background:#211b17;color:#cabba7;font-size:12.5px;padding:26px 0 34px}
+footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--gold2)}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="shell">
+  <div class="wordmark">NK / Nikhil Khedkar<small>Design Strategist · Human × Machine Systems</small></div>
+  <nav><span class="pill">Application evidence</span><a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a><a href="https://github.com/nickhilster">GitHub</a><a href="https://www.teambotics.app/">TeamBotics</a></nav>
+</div></div>
+
+<header class="hero"><div class="shell">
+  <p class="eyebrow">For the Technology Delivery Lead, Enterprise AI posting · Req R_368890</p>
+  <h1>A proof of concept earns the right to scale — or it doesn't.</h1>
+  <p class="lead">An enterprise AI program lives or dies on its scale decisions. Mine run the same way every time: frame the business problem before anyone reaches for a model, assess whether the data can support the claim, write the evaluation criteria down before the pilot runs, and let the measured outcome — not the demo — decide what scales. Responsible AI is part of the build, not a review after it.</p>
+  <div class="btns"><a class="btn-solid" href="#evidence">See the evidence</a><a class="btn-line" href="#plan">First 90 days</a></div>
+  <div class="chips"><span class="chip">Toronto · Hybrid</span><span class="chip">Enterprise AI program</span><span class="chip">Proofs of concept</span><span class="chip">Responsible AI</span><span class="chip">Adoption metrics</span></div>
+</div></header>
+
+<section><div class="shell">
+  <p class="kicker">What this role actually is</p>
+  <h2>The program's delivery conscience.</h2>
+  <p class="deck">Read by its responsibilities, the role is product strategy carried through delivery: a multi-quarter roadmap for AI-powered solutions, proofs of concept run as scale decisions, cross-functional delivery with risks and trade-offs in the open, and adoption measured in KPIs the portfolio leadership can see. That is a description of work I have already done — inside a regulated enterprise's platform program, and in a portfolio of AI products of my own.</p>
+  <div class="cards">
+    <div class="card"><p class="num">01</p><h3>Frame the problem before the model.</h3><p>A proof of concept that starts from a technology looking for a use produces a demo. One that starts from a business problem, framed in the operator's terms, produces a decision. At RBH, stakeholder discovery became defined use cases before any prototype was built.</p></div>
+    <div class="card"><p class="num">02</p><h3>Evaluation criteria before the pilot runs.</h3><p>Criteria written after the results are in are not criteria. LTB Buddy ships only through golden evaluation sets, frozen test sets and sealed blind test sets behind a fail-closed gate — the same discipline, applied to a scale decision, is what separates a program from a showcase.</p></div>
+    <div class="card"><p class="num">03</p><h3>Responsible AI is built in.</h3><p>Traceability, human review where the risk sits, privacy by design, audit trails that reconstruct every decision. I build those controls as working software — DyKnow's decision log, the Marketer Agent's compliance review — not as a framework document the delivery team is asked to remember.</p></div>
+  </div>
+</div></section>
+
+<section id="evidence"><div class="shell">
+  <p class="kicker">Selected evidence</p>
+  <h2>Strategy, evaluation and delivery — in production.</h2>
+  <p class="deck">Each item below is live or inspectable. Demos are linked; the numbers are the ones the work was graded on.</p>
+  <div class="cards">
+    <div class="card"><span class="tag">Enterprise program</span><h3>Platform advancement &amp; enablement, RBH / PMI</h3><p>Three teams of two — retail store software, marketing online, analytics — plus three AI initiatives reporting to the Director of REEV. A 90-day roadmap leadership decided from, Microsoft 365 Copilot prototypes for onboarding and travel, prompt libraries colleagues run themselves, all carried through legal and compliance review.</p><p class="links"><a href="https://youtu.be/oDcXn4t1ZMA">Watch the Marketer Agent demo →</a></p></div>
+    <div class="card"><span class="tag">In production</span><h3>LTB Buddy</h3><p>An agentic product live in a regulated domain — Ontario tenancy law — that ships only through golden evaluation sets, frozen test sets and sealed blind test sets behind a fail-closed release gate. Its value case is public arithmetic: $50 for filing preparation against published paralegal rates of $150 to $350 an hour.</p><p class="links"><a href="https://youtu.be/8xOBq0e6YRY">Watch the tenant tour →</a> · <a href="https://youtu.be/3TcT-xHMo40">Clinic review →</a> · <a href="https://ltbbuddy.ca">ltbbuddy.ca</a></p></div>
+    <div class="card"><span class="tag">Public · MIT</span><h3>DyKnow</h3><p>Traceability built as software: watches approved sources, detects when a change makes shared knowledge stale, drafts the update and routes it through human review — with a decision log and a full audit trail. CLI, MCP server with 10 tools, VS Code extension; 245 tests, CI on three operating systems.</p><p class="links"><a href="https://github.com/nickhilster/DyKnow">View the project →</a></p></div>
+    <div class="card"><span class="tag">Public · MIT</span><h3>Claim Checker</h3><p>Claim verification where every claim is atomic and hyperlinked to a primary source, sources are independence-grouped, and anything unsourced is not published — cite or abstain, with a 14-day right of reply and a published corrections protocol. Quality and fairness controls designed into the system itself.</p><p class="links"><a href="https://verify.teambotics.app">verify.teambotics.app →</a></p></div>
+    <div class="card"><span class="tag">Operating result</span><h3>Delivery on a scoreboard, Best Buy Canada</h3><p>Two teams totalling 18 people. A service-workflow redesign that cut Geek Squad repair turnaround from approximately five business days to under 48 hours, in an operation that led company NPS rankings every month from November 2022 through February 2024 — performance run on Power BI dashboards, baselines before, benefits after.</p></div>
+    <div class="card"><span class="tag">Live</span><h3>RyFine</h3><p>Prompt refinement that turns rough intent into structured, provider-ready instructions, with inspectable prompt assembly and privacy-first options — user-owned keys, Browser AI, Ollama. A/B model comparison and token-budget visibility built in: product health measured in the product, not surveyed after the fact.</p><p class="links"><a href="https://youtu.be/1i-Uy-oPmP8">Watch the demo →</a> · <a href="https://www.ryfine.app/">ryfine.app</a></p></div>
+  </div>
+  <div class="callout"><p>“A demo proves a model can do something once. Evaluation criteria, a baseline and an audit trail prove a program should scale it — that is the difference I am hired to make.”</p></div>
+</div></section>
+
+<section><div class="shell">
+  <p class="kicker">Method</p>
+  <h2>How a proof of concept runs.</h2>
+  <p class="deck">The same five moves, whether the candidate is a claims workflow, an underwriting assistant or an onboarding agent.</p>
+  <div class="method">
+    <div><b>Frame</b><span>The business problem in the operator's terms, with the owner named.</span></div>
+    <div><b>Assess</b><span>Data readiness checked honestly — can the data support the claim?</span></div>
+    <div><b>Prove</b><span>A rapid, scoped build against the real workflow, not a sandbox theatre piece.</span></div>
+    <div><b>Evaluate</b><span>Outcomes measured against criteria written before the run.</span></div>
+    <div><b>Scale or stop</b><span>The decision, its evidence and its trade-offs recorded where leadership can inspect them.</span></div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="shell">
+  <p class="kicker">First 90 days</p>
+  <h2>A beginning, in three moves.</h2>
+  <div class="plan">
+    <div class="card"><p class="when">Days 1–30 · Slate and criteria</p><h3>The first slate, chosen properly.</h3><p>Sit with the AI Program Lead and the portfolio's stakeholders to pick the first proof-of-concept slate together — problems worth solving, each framed in the business's own terms, with its data-readiness assessment and evaluation criteria written down before anything is built. Set the KPI and adoption baselines alongside.</p></div>
+    <div class="card"><p class="when">Days 31–60 · Delivery rhythm</p><h3>Proofs running, trade-offs visible.</h3><p>First proofs in flight with the delivery rhythm standing: risks, dependencies, vendor deliverables and timelines tracked in the open, responsible-AI controls — traceability, human review, privacy — designed into each build from its first version.</p></div>
+    <div class="card"><p class="when">Days 61–90 · Scale or stop</p><h3>The first decisions, on evidence.</h3><p>Run the first scale-or-stop reviews against the criteria set in month one, present the outcomes and the multi-quarter roadmap to portfolio leadership, and let the measured results — not the demos — set what the program does next.</p></div>
+  </div>
+</div></section>
+
+<div class="cta"><div class="shell">
+  <h2>The evidence is the application.</h2>
+  <p>Everything on this page is live, inspectable, or linked to a demo. I would welcome a substantive, evidence-based conversation about Marsh's AI program — which problems belong on the first slate, and what each one has to prove.</p>
+  <a href="mailto:nikhil.d.khedkar@gmail.com">nikhil.d.khedkar@gmail.com</a>
+</div></div>
+
+<footer><div class="shell">
+  <span>Nikhil Khedkar · Toronto, ON · <a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a> · <a href="https://github.com/nickhilster">GitHub</a> · <a href="https://nikdesign.ca">nikdesign.ca</a></span>
+  <span>This page and the accompanying application materials were prepared with AI assistance.</span>
+</div></footer>
+</body>
+</html>
