@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reliability is built before the incident. — Nikhil Khedkar</title>
+<!-- rootly-jd-2026-12-22 -->
+<style>
+:root{--paper:#fffaf0;--cream:#f9edce;--ink:#302923;--soft:#665950;--gold:#e9b642;--gold2:#f2d480;--red:#a53e2e;--border:#d6cbb7;--white:#fffefb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline}
+.shell{max-width:1110px;margin:0 auto;padding:0 28px}
+.sitebar{background:var(--white);border-bottom:1px solid var(--border)}
+.sitebar .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.wordmark{font-size:17px;font-weight:850;letter-spacing:-.04em}
+.wordmark small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.sitebar nav{font-size:13px;font-weight:650}
+.sitebar nav a{color:var(--ink);margin-left:18px}
+.pill{display:inline-block;background:#f7df9b;border-radius:99px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hero{background:radial-gradient(circle at 86% 28%,#f5d36c 0,#f9eabc 26%,#fffaf0 60%);padding:86px 0 84px;border-bottom:1px solid var(--border)}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:var(--red);margin:0 0 18px}
+h1{font-size:clamp(42px,6.6vw,79px);letter-spacing:-.065em;line-height:1.02;margin:0 0 22px;font-weight:850}
+.lead{font-size:clamp(17px,2.2vw,22px);color:var(--ink);max-width:44em;margin:0 0 28px}
+.btns a{display:inline-block;padding:13px 24px;border-radius:7px;font-weight:700;font-size:15px;margin-right:12px}
+.btn-solid{background:var(--ink);color:#fff7e6}
+.btn-solid:hover{text-decoration:none;background:#211b17}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
+.btn-line:hover{text-decoration:none}
+.chips{margin-top:30px;display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--border);background:var(--white);border-radius:99px;padding:6px 14px;font-size:12.5px;font-weight:650;color:var(--soft)}
+section{padding:70px 0;border-bottom:1px solid var(--border)}
+.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);font-weight:800;margin:0 0 10px}
+h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.048em;line-height:1.08;margin:0 0 12px;font-weight:850}
+.deck{font-size:18px;color:var(--soft);max-width:46em;margin:0 0 34px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:27px;min-height:220px}
+.card .num{font-size:12px;font-weight:850;color:var(--red);letter-spacing:.1em;margin:0 0 12px}
+.card h3{font-size:23px;letter-spacing:-.03em;margin:0 0 10px;line-height:1.15}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);border:1px solid var(--border);border-radius:99px;padding:4px 10px;margin:0 0 14px;background:var(--paper)}
+.card .links{margin-top:16px;font-size:13.5px;font-weight:700}
+.method{display:flex;flex-wrap:wrap;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--white)}
+.method div{flex:1 1 160px;padding:20px;border-right:1px solid var(--border)}
+.method div:last-child{border-right:0}
+.method b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.method span{color:var(--soft);font-size:14.5px}
+.callout{background:var(--cream);border-left:4px solid var(--red);padding:23px 26px;font-size:17px;margin:34px 0 0}
+.callout p{margin:0}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.plan .card{min-height:0}
+.plan .when{font-size:12px;font-weight:850;color:var(--red);letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
+.cta{background:var(--ink);color:#fff7e6;padding:56px 0}
+.cta h2{color:#fff7e6}
+.cta p{color:#e8dcc4;max-width:44em}
+.cta a{display:inline-block;background:var(--gold);color:var(--ink);padding:13px 24px;border-radius:7px;font-weight:800;margin-top:10px}
+.cta a:hover{text-decoration:none;background:var(--gold2)}
+footer{background:#211b17;color:#cabba7;font-size:12.5px;padding:26px 0 34px}
+footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--gold2)}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="shell">
+  <div class="wordmark">NK / Nikhil Khedkar<small>Design Strategist · Human × Machine Systems</small></div>
+  <nav><span class="pill">Application evidence</span><a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a><a href="https://github.com/nickhilster">GitHub</a><a href="https://www.teambotics.app/">TeamBotics</a></nav>
+</div></div>
+
+<header class="hero"><div class="shell">
+  <p class="eyebrow">For the Senior Product Engineer posting · Gem Job ID 4015886007</p>
+  <h1>Reliability is built before the incident.</h1>
+  <p class="lead">An incident product is judged on the worst day its users ever have. What carries that day is decided earlier — in the release gates, the drift detection, the details sweated when nothing was on fire. That is where my work lives: production software, owned end to end, with reliability treated as a property of how it is built.</p>
+  <div class="btns"><a class="btn-solid" href="#evidence">See the evidence</a><a class="btn-line" href="#plan">First 90 days</a></div>
+  <div class="chips"><span class="chip">Toronto, ON</span><span class="chip">End-to-end product ownership</span><span class="chip">Release engineering &amp; evaluation gates</span><span class="chip">Incident &amp; reliability tooling</span></div>
+</div></header>
+
+<section><div class="shell">
+  <p class="kicker">What this role actually is</p>
+  <h2>An owner seat, measured on what ships.</h2>
+  <p class="deck">Read by its responsibilities, the role is end-to-end feature ownership — scoping to production — with obsessive taste, systems thinking across tech debt and scale, and work done closely with customers. The posting says it values execution, ownership and impact over pedigree. This page is the execution record.</p>
+  <div class="cards">
+    <div class="card"><p class="num">01</p><h3>Own it end to end.</h3><p>Every product in my portfolio was scoped, designed, built and released by me — no handoffs, no waiting for another team. When something breaks, the person who built it is the person who fixes it, and the record shows that loop closing in production.</p></div>
+    <div class="card"><p class="num">02</p><h3>Gate the release, not the hope.</h3><p>Quality enforced by the pipeline: golden evaluation sets, frozen test sets, sealed blind test sets, a fail-closed release gate. Software people rely on under pressure has to earn its release — the gate is the product's promise, kept mechanically.</p></div>
+    <div class="card"><p class="num">03</p><h3>Sweat the details.</h3><p>I am an experience designer by formation. Polish is a reliability feature: people trust what feels considered, and they trust it most when everything around them is going wrong. The details are not decoration — they are the interface under stress.</p></div>
+  </div>
+</div></section>
+
+<section id="evidence"><div class="shell">
+  <p class="kicker">Selected evidence</p>
+  <h2>Shipped, tested, in production.</h2>
+  <p class="deck">Each item below is live or inspectable. I build by directing AI coding agents against written acceptance criteria — I scope, architect, set the tests and gates, review what ships, and own the result. Judge the record, not the method's novelty.</p>
+  <div class="cards">
+    <div class="card"><span class="tag">In production</span><h3>LTB Buddy</h3><p>An agentic product live in a regulated domain — Ontario tenancy law — that ships only through golden evaluation sets, frozen test sets and sealed blind test sets behind a fail-closed release gate. Built with the legal clinics and tenants who use it; a wrong answer costs someone their home, so the release bar is set accordingly.</p><p class="links"><a href="https://youtu.be/8xOBq0e6YRY">Watch the demo →</a> · <a href="https://ltbbuddy.ca">ltbbuddy.ca</a></p></div>
+    <div class="card"><span class="tag">Prototype</span><h3>ResponseBuddy</h3><p>An incident-response command-center prototype built on an evidence taxonomy — observed, inferred, unknown, human decision — so a responder under pressure can see what is known, what is guessed, and what is theirs to decide. The taxonomy is the interface.</p></div>
+    <div class="card"><span class="tag">Public · MIT</span><h3>DyKnow</h3><p>Knowledge-drift detection: watches approved sources, detects when a change makes shared knowledge stale, drafts the update and routes it through human review with a decision log and an audit trail. CLI, MCP server with 10 tools, VS Code extension; 245 automated tests, CI on Linux, macOS and Windows.</p><p class="links"><a href="https://github.com/nickhilster/DyKnow">View the project →</a></p></div>
+    <div class="card"><span class="tag">Live — Microsoft Store</span><h3>CodexSidecar</h3><p>A Tauri desktop console for developers who work with coding agents: scoped sessions, app-server chat, review of agent output before it lands. Conceived, designed, built, packaged and shipped through the Microsoft Store by me — the store listing is the receipt.</p><p class="links"><a href="https://www.teambotics.app/">teambotics.app →</a></p></div>
+    <div class="card"><span class="tag">Local-first tool</span><h3>FileBuddy</h3><p>A local-first file assistant: read-only scanning and human-approved actions on the user's own machine — nothing moves without the owner's say-so. A 63-test suite covers the scan, approval and action paths. Reliability as restraint.</p></div>
+    <div class="card"><span class="tag">Live</span><h3>RyFine</h3><p>Prompt refinement that turns rough intent into structured, provider-ready instructions — inspectable prompt assembly, project context, privacy-first options including user-owned keys, Browser AI and Ollama, and token-budget visibility built in.</p><p class="links"><a href="https://youtu.be/1i-Uy-oPmP8">Watch the demo →</a> · <a href="https://www.ryfine.app/">ryfine.app</a></p></div>
+  </div>
+  <div class="callout"><p>“The quality of a response is set long before the incident — by the quality of the system around the responder. Gates, logs and honest labels are not bureaucracy. They are what calm looks like, built in advance.”</p></div>
+</div></section>
+
+<section><div class="shell">
+  <p class="kicker">Method</p>
+  <h2>How the work runs.</h2>
+  <p class="deck">The same five moves, whether the feature is a settings page or the system that pages someone at 3 a.m.</p>
+  <div class="method">
+    <div><b>Scope</b><span>The real problem, from the user's chair — support tickets and customer calls before roadmaps.</span></div>
+    <div><b>Specify</b><span>Written acceptance criteria before the build; the test is designed with the feature.</span></div>
+    <div><b>Build</b><span>Small slices, shipped fast, each one complete enough to judge.</span></div>
+    <div><b>Gate</b><span>Evaluation sets and automated tests decide whether it releases — fail-closed, not fail-hopeful.</span></div>
+    <div><b>Learn</b><span>Production behaviour feeds the next slice; drift and staleness get detected, not discovered by users.</span></div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="shell">
+  <p class="kicker">First 90 days</p>
+  <h2>A beginning, in three moves.</h2>
+  <div class="plan">
+    <div class="card"><p class="when">Days 1–30 · Ship something real</p><h3>One slice, end to end.</h3><p>Take one complete slice of the product — a small feature or a known rough edge — and carry it from scoping to production, learning the codebase and the team's habits by shipping. Sit in on customer and support conversations from the first week.</p></div>
+    <div class="card"><p class="when">Days 31–60 · Go deeper</p><h3>Systems, not just features.</h3><p>Map where the product's reliability is actually decided — the release path, the alerting, the knowledge that goes stale — and take on a systems-level piece: tech debt that is costing velocity, or infrastructure that is costing sleep.</p></div>
+    <div class="card"><p class="when">Days 61–90 · Raise the bar</p><h3>Discipline that travels.</h3><p>Bring the evaluation-gate habit into the team's release practice where it earns its place, and own a customer-facing feature end to end — scoped with the customers it serves, shipped behind criteria written before the build.</p></div>
+  </div>
+</div></section>
+
+<div class="cta"><div class="shell">
+  <h2>The evidence is the application.</h2>
+  <p>Everything on this page is live, inspectable, or linked to a demo. I would welcome a substantive conversation about building the product companies trust on their worst day — and what the first slice should be.</p>
+  <a href="mailto:nikhil.d.khedkar@gmail.com">nikhil.d.khedkar@gmail.com</a>
+</div></div>
+
+<footer><div class="shell">
+  <span>Nikhil Khedkar · Toronto, ON · <a href="https://www.linkedin.com/in/nikhil-khedkar">LinkedIn</a> · <a href="https://github.com/nickhilster">GitHub</a> · <a href="https://nikdesign.ca">nikdesign.ca</a></span>
+  <span>This page and the accompanying application materials were prepared with AI assistance.</span>
+</div></footer>
+</body>
+</html>
