@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="build" content="digipalz-cookies-2026-12-31">
+<title>What Are Internet Cookies? — A Kid-Friendly Explainer (Concept for Digipalz)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&family=Urbanist:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+--purple:#7c3aed;--deep:#7b34bf;--deep2:#8b2db3;--magenta:#e91e8c;--magenta2:#f00068;--pink:#ec4899;
+--lime:#cafd06;--sky:#60a5fa;--amber:#fbbf24;
+--ink:#111827;--body:#374151;--soft:#6b7280;--line:#e9e4f5;
+--surface:#ffffff;--wash:#f8fafc;
+--grad-hero:linear-gradient(120deg,#7c3aed 0%,#e91e8c 58%,#8b5cf6 100%);
+--grad-band:linear-gradient(180deg,#7b35c0 0%,#f00068 100%);
+--shadow:0 10px 30px rgba(124,58,237,.10),0 2px 8px rgba(17,24,39,.05);
+--shadow-lg:0 18px 44px rgba(123,52,191,.16),0 4px 14px rgba(17,24,39,.06);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wash);color:var(--body);font-family:"Arimo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;font-size:16px}
+a{color:var(--purple)}
+.shell{max-width:1110px;margin:0 auto;padding:0 28px}
+.sitebar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.sitebar .shell{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.wordmark{font-family:"Urbanist",sans-serif;font-size:19px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.wordmark small{display:block;font-family:"Poppins",sans-serif;font-size:10px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--purple)}
+.badge{font-family:"Poppins",sans-serif;font-size:11px;font-weight:600;background:var(--grad-hero);color:#fff;border-radius:9999px;padding:6px 14px;letter-spacing:.06em;box-shadow:0 4px 14px rgba(233,30,140,.28)}
+nav.links a{font-family:"Poppins",sans-serif;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;margin-left:18px}
+nav.links a:hover{color:var(--magenta)}
+.hero{background:var(--grad-hero);color:#fff;padding:84px 0 80px}
+.eyebrow{font-family:"Poppins",sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:600;color:#fff;opacity:.92}
+h1{font-family:"Urbanist",sans-serif;font-weight:900;font-size:clamp(40px,6.4vw,74px);letter-spacing:-.03em;line-height:1.04;margin:14px 0 18px;color:#fff}
+.lead{font-size:clamp(17px,2.2vw,21px);color:rgba(255,255,255,.92);max-width:820px}
+.chips{margin-top:24px}
+.chip{display:inline-block;border:1.5px solid rgba(255,255,255,.55);border-radius:9999px;padding:6px 14px;font-family:"Poppins",sans-serif;font-size:12.5px;font-weight:500;color:#fff;margin:0 8px 8px 0;background:rgba(255,255,255,.10)}
+.cta{display:inline-block;margin-top:28px;margin-right:12px;padding:13px 26px;border-radius:9999px;font-family:"Poppins",sans-serif;font-weight:600;text-decoration:none;font-size:15px;transition:transform .15s ease,box-shadow .15s ease}
+.cta.solid{background:var(--lime);color:var(--ink);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.cta.solid:hover{transform:translateY(-2px)}
+.cta.line{border:2px solid rgba(255,255,255,.85);color:#fff}
+.cta.line:hover{background:rgba(255,255,255,.12)}
+section{padding:70px 0;border-bottom:1px solid var(--line);background:var(--surface)}
+section:nth-of-type(even){background:var(--wash)}
+.kicker{display:inline-block;font-family:"Poppins",sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--purple);font-weight:600;background:rgba(124,58,237,.09);border-radius:9999px;padding:5px 13px}
+h2{font-family:"Urbanist",sans-serif;font-weight:800;font-size:clamp(27px,3.7vw,42px);letter-spacing:-.025em;line-height:1.12;margin:14px 0 10px;color:var(--ink)}
+.deck{font-size:18px;color:var(--body);max-width:840px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+.card .num{font-family:"Poppins",sans-serif;font-size:13px;font-weight:700;color:var(--magenta)}
+.card h3{font-family:"Urbanist",sans-serif;font-weight:800;font-size:23px;letter-spacing:-.02em;margin:8px 0;color:var(--ink)}
+.card p{color:var(--body);font-size:15.5px}
+.card.nosy{border-color:rgba(233,30,140,.35)}
+.status{font-family:"Poppins",sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.1em;color:var(--purple);text-transform:uppercase}
+.callout{background:linear-gradient(120deg,rgba(124,58,237,.07),rgba(233,30,140,.07));border-left:5px solid var(--magenta);border-radius:0 16px 16px 0;padding:24px 26px;font-size:17px;color:var(--ink);margin-top:34px}
+.callout small{display:block;margin-top:10px;color:var(--soft);font-size:13px}
+.method{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.step{flex:1;min-width:200px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;font-family:"Poppins",sans-serif;font-weight:600;color:var(--ink);box-shadow:var(--shadow)}
+.step small{display:block;color:var(--magenta);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.step span{font-family:"Arimo",sans-serif;font-weight:400;color:var(--body);font-size:14.5px;display:block;margin-top:4px}
+.banner-mock{max-width:760px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow-lg);padding:30px 32px}
+.banner-mock h3{font-family:"Urbanist",sans-serif;font-weight:800;font-size:22px;color:var(--ink);margin:0 0 8px}
+.banner-mock p{font-size:15px;margin:0 0 18px}
+.banner-mock .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{font-family:"Poppins",sans-serif;font-weight:600;font-size:14px;border-radius:9999px;padding:10px 22px;border:2px solid transparent}
+.btn.accept{background:var(--grad-hero);color:#fff}
+.btn.necessary{background:#fff;border-color:var(--line);color:var(--ink)}
+.lesson-link{font-family:"Poppins",sans-serif;font-weight:600;font-size:14px;color:var(--purple);text-decoration:none;border-bottom:2px solid var(--lime);margin-left:6px}
+.lesson-link:hover{color:var(--magenta);border-bottom-color:var(--magenta)}
+.mock-note{text-align:center;color:var(--soft);font-size:13.5px;margin-top:16px;font-family:"Poppins",sans-serif}
+.band{background:var(--grad-band);color:#fff;padding:66px 0}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.92);font-size:18px;max-width:800px}
+.band .cta{margin-top:22px;background:#fff;color:var(--deep);box-shadow:0 8px 22px rgba(0,0,0,.20)}
+.band .cta:hover{transform:translateY(-2px)}
+footer{background:#22103f;color:#cfc2ee;font-size:12px;padding:28px 0}
+footer .shell{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:#cfc2ee}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<!-- digipalz-cookies-2026-12-31 -->
+<header class="sitebar"><div class="shell">
+<div class="wordmark">Cookies, Explained<small>A first lesson in online safety</small></div>
+<nav class="links"><a href="#idea">The big idea</a><a href="#how">How they work</a><a href="#kinds">Two kinds</a><a href="#safe">Staying in charge</a></nav>
+<span class="badge">CONCEPT DEMO</span>
+</div></header>
+
+<div class="hero"><div class="shell">
+<div class="eyebrow">For kids 8–12 · and their grown-ups</div>
+<h1>What are internet cookies?</h1>
+<p class="lead">Not the snack kind. A cookie is a tiny note a website asks your browser to hold on to — like the wristband you get at an amusement park, or a library card with a special number on it. This page is the one a cookie pop-up should send you to: two minutes here, and the pop-up will never boss you around again.</p>
+<div class="chips"><span class="chip">2-minute read</span><span class="chip">No sign-up</span><span class="chip">Grown-ups learn too</span></div>
+<a class="cta solid" href="#idea">Start with the big idea</a><a class="cta line" href="#kinds">Meet the two kinds</a>
+</div></div>
+
+<section><div class="shell">
+<div class="kicker">The pop-up, upgraded</div>
+<h2>Where this page lives.</h2>
+<p class="deck">Every website shows a cookie banner. Almost every banner just asks you to click something. This one would teach you something first — because a banner is a question, and you deserve to know what the question means before you answer it.</p>
+<div style="margin-top:38px">
+<div class="banner-mock" role="img" aria-label="A sample cookie banner with a link that reads: New here? Find out what cookies are.">
+<h3>We value your privacy</h3>
+<p>We use cookies to remember you and keep the game running. Some cookies belong to other companies. You choose which ones we may use.</p>
+<div class="row"><span class="btn accept">Accept all</span><span class="btn necessary">Necessary only</span><a class="lesson-link" href="#idea">New here? What are cookies? →</a></div>
+</div>
+<p class="mock-note">That one small link is the whole idea. It turns a legal chore into Lesson Zero.</p>
+</div>
+</div></section>
+
+<section id="idea"><div class="shell">
+<div class="kicker">The big idea</div>
+<h2>Websites have amnesia.</h2>
+<p class="deck">Without cookies, a website would forget you completely every time you clicked to a new page. It wouldn't know you were logged in. It wouldn't remember your game, your avatar, or the volume you picked. Cookies are how a website remembers you between clicks — a wristband it can recognize when you walk back up to the gate.</p>
+<div class="callout">A cookie is not a program and not a snack. It is a tiny note made of text, with a code on it — and your browser carries it, the way your pocket carries a ticket stub.</div>
+</div></section>
+
+<section id="how"><div class="shell">
+<div class="kicker">How they work</div>
+<h2>The amusement park trick, in three steps.</h2>
+<div class="grid">
+<div class="card"><div class="num">Step 1</div><h3>You get your wristband</h3><p>The first time you visit a website, it hands your computer a tiny digital note — the cookie. The note has a code on it, like the number on a wristband.</p></div>
+<div class="card"><div class="num">Step 2</div><h3>Your browser keeps it safe</h3><p>Your browser — Chrome, Safari, Firefox — holds the note in its pocket. The website can't reach into the pocket. It can only ask to see the note again.</p></div>
+<div class="card"><div class="num">Step 3</div><h3>The website remembers you</h3><p>When you click to the next page, your browser shows the note. The website reads the code and says: "Welcome back! You're still logged in, and here's your game, right where you left it."</p></div>
+</div>
+</div></section>
+
+<section id="kinds"><div class="shell">
+<div class="kicker">Two kinds</div>
+<h2>Helpful cookies and nosy cookies.</h2>
+<p class="deck">Not all cookies work for the same boss. Knowing which is which is most of what there is to know.</p>
+<div class="grid2">
+<div class="card"><div class="status">First-party · from the site you're on</div><h3>The helpful ones</h3><p>These come directly from the website you are visiting. They remember your high score, keep your sound the way you set it, remember your favourite avatar, and keep you logged in while you play. Without them, the site couldn't work properly — they'd be the wristband from the park you're actually in.</p></div>
+<div class="card nosy"><div class="status">Third-party · from somebody else</div><h3>The nosy ones</h3><p>Sometimes advertisers sneak their own cookies onto a website. Look at a cool skateboard on one site, and a nosy cookie remembers. Later, on a totally different site, that advertiser spots the cookie — and shows you skateboard ads. The wristband isn't from this park at all. It's tracking which parks you visit.</p></div>
+</div>
+</div></section>
+
+<section id="safe"><div class="shell">
+<div class="kicker">Staying in charge</div>
+<h2>Are cookies safe?</h2>
+<p class="deck">Yes — mostly. Cookies aren't viruses and they can't break your computer. They're just tiny notes of text. The thing to be smart about is the nosy kind, because they watch where you go. The good news: the choice is yours, and the pop-up is where you make it.</p>
+<div class="method">
+<div class="step"><small>Rule 1</small>Read the pop-up<span>It's a question, not an order. You are allowed to take your time with it.</span></div>
+<div class="step"><small>Rule 2</small>"Necessary only" is a complete answer<span>So is "Reject all." A website that only works if you accept everything is telling you something about itself.</span></div>
+<div class="step"><small>Rule 3</small>Clear them out together<span>Every so often, ask a grown-up to help you clear old cookies. Think of it as taking off last month's wristbands.</span></div>
+</div>
+<div class="callout">You just learned online safety from a cookie pop-up — before a game, before a quiz, before signing up for anything.<small>That is the entire idea: on a site that teaches kids to stay safe online, even the banner teaches.</small></div>
+</div></section>
+
+<div class="band"><div class="shell">
+<h2>The banner was your first lesson.</h2>
+<p>Most websites treat the cookie pop-up as a legal chore to get past you as fast as possible. A learning product can treat it as the front door — the first thing it ever teaches a family, at the exact moment the family is deciding how much to trust it.</p>
+<a class="cta" href="https://digipalz.ca">Back to Digipalz</a>
+</div></div>
+
+<footer><div class="shell">
+<span>Concept demo by Nikhil Khedkar — showing what a "What are cookies?" link on the Digipalz cookie banner could open. Not an official Digipalz page.</span>
+<span><a href="https://visit.nikdesign.ca/digipalz-jd">The application page</a></span>
+</div></footer>
+</body>
+</html>
